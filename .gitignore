@@ -2,6 +2,7 @@ node_modules/
 dist/
 .venv/
 .playwright-cli/
+.workbuddy/
 .DS_Store
 *.log
 verification/*.sqlite
