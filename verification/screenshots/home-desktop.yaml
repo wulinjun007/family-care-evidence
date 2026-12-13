@@ -1,0 +1,2673 @@
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - link "家事证据所首页" [ref=e5]:
+      - /url: "#top"
+      - generic [ref=e6]: 事
+      - generic [ref=e7]:
+        - strong [ref=e8]: 家事证据所
+        - generic [ref=e9]: FAMILY PROOF, NOT HYPE
+    - navigation "主导航" [ref=e10]:
+      - link "机会" [ref=e11]:
+        - /url: "#opportunities"
+      - link "闭环" [ref=e12]:
+        - /url: "#workflow"
+      - link "20 个项目" [ref=e13]:
+        - /url: "#projects"
+      - link "行动" [ref=e14]:
+        - /url: "#action"
+    - button "切换到夜读模式" [ref=e16] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - paragraph [ref=e22]: 2026 · 家庭痛点机会验证手册
+        - heading [level=1] [ref=e23]:
+          - text: 别从赛道开始。从一个家庭的
+          - emphasis [ref=e24]: 具体麻烦
+          - text: 开始。
+        - paragraph [ref=e25]:
+          - text: 育儿累、养老难、资产慌、关系差，都不是生意成立的证据。真正的起点是：
+          - strong [ref=e26]: 谁愿意为什么结果付费，你能否安全交付。
+        - generic [ref=e27]:
+          - link "先看四个验证入口" [ref=e28]:
+            - /url: "#opportunities"
+          - link "查看真实试跑记录" [ref=e31]:
+            - /url: "#workflow"
+        - generic [ref=e32]:
+          - generic [ref=e33]: "01"
+          - text: 没有真实支付，不宣布机会成立。
+          - generic [ref=e34]: "02"
+          - text: 没有人工审核，不自动执行高风险动作。
+      - figure "照护不是一个抽象市场。 它发生在每一个具体日常里。 Tuti Isnawati / Pexels 情境示意，非中国受访家庭" [ref=e35]:
+        - generic [ref=e36]: FIELD NOTE / 001
+        - img "成年女儿在家中为年长母亲梳理头发" [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]: 照护不是一个抽象市场。它发生在每一个具体日常里。
+          - generic [ref=e40]: Tuti Isnawati / Pexels情境示意，非中国受访家庭
+      - generic [ref=e41]: 研究日期2026.12.13成都 ⇄ 重庆
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: 人口数
+        - strong [ref=e45]: 不是订单
+      - generic [ref=e46]:
+        - generic [ref=e47]: AI 摘要
+        - strong [ref=e48]: 不是证据
+      - generic [ref=e49]:
+        - generic [ref=e50]: 工具数量
+        - strong [ref=e51]: 不是壁垒
+      - paragraph [ref=e52]: 先拿到行为证据，再决定做什么。先算清最坏情况，再决定不做什么。
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]: "01"
+          - text: 四个具体入口
+        - generic [ref=e57]:
+          - heading "痛苦很大，切口要小。" [level=2] [ref=e58]
+          - paragraph [ref=e60]: 这些不是四个推荐赛道，而是四张待证伪的实验卡。点击切换，查看付费方假设、最小实验与停止信号。
+      - tablist "家庭痛点分类" [ref=e61]:
+        - tab "01 养老难" [selected] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: "01"
+          - text: 养老难
+        - tab "02 育儿累" [ref=e64] [cursor=pointer]:
+          - generic [ref=e65]: "02"
+          - text: 育儿累
+        - tab "03 资产慌" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: "03"
+          - text: 资产慌
+        - tab "04 关系差" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]: "04"
+          - text: 关系差
+      - article [ref=e70]:
+        - generic [ref=e71]:
+          - paragraph [ref=e72]: 复诊协调 · 非诊断性记录 · 家属回传
+          - heading "把远方的担心，变成一次有回传的陪同。" [level=3] [ref=e73]
+          - paragraph [ref=e74]: 付费方假设：异地工作的成年子女；医疗决定仍由老人本人作出。
+          - generic [ref=e75]:
+            - text: 证据与边界
+            - paragraph [ref=e76]: 上门看病是调查中需求最高的社区养老服务（29.1%）。这证明任务存在，不证明你的服务一定有人付费。
+            - link "查看原始来源" [ref=e77]:
+              - /url: https://www.chinafpa.org.cn/tzgg/202410/t20241025_19389.html
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - heading "7 天最小实验" [level=4] [ref=e84]
+              - list [ref=e85]:
+                - listitem [ref=e86]: 访谈 5 个异地家庭与 3 个交付方
+                - listitem [ref=e87]: 走通一次资料核对、路线提醒和回传
+                - listitem [ref=e88]: 记录交通、候诊、沟通、取消和售后的真实时间
+            - generic [ref=e89]:
+              - heading "何时停止或修改" [level=4] [ref=e90]
+              - paragraph [ref=e91]: 边界不被医院或家庭认可；每单时间不可控；没有真实支付或交付风险不可接受。
+        - generic [ref=e92]:
+          - figure "Kampus Production / Pexels · 情境示意，非受访家庭" [ref=e93]:
+            - img "两位照护者在家中协助老人起身，情境示意" [ref=e94]
+          - generic [ref=e96]:
+            - strong [ref=e97]: 87.3%
+            - generic [ref=e98]: 老年人选择在家接受照料
+            - generic [ref=e99]: 第五次全国抽样调查，标准时点 2021-08-01
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - paragraph [ref=e102]: 把现场放到桌上
+        - heading "服务不是流程图。 是等待、搀扶、解释， 和最后一句“已经好了”。" [level=2] [ref=e103]: 服务不是流程图。是等待、搀扶、解释，和最后一句“已经好了”。
+        - paragraph [ref=e104]: 视频只用于理解照护情境，不是用户研究证据，也不代表中国受访家庭。默认不自动播放。
+        - link "cottonbro studio / Pexels · 原片与许可" [ref=e105]:
+          - /url: https://www.pexels.com/video/a-woman-taking-care-of-the-elderly-6943483/
+      - generic [ref=e110]:
+        - generic [ref=e111]: 你的浏览器不支持视频，请通过来源链接观看。
+        - generic [ref=e112]: 00:44 · HOME CARE / FIELD FOOTAGE
+    - generic [ref=e113]:
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: "02"
+          - text: 先把标准抬高
+        - generic [ref=e117]:
+          - heading "更深入，不是更长。" [level=2] [ref=e118]
+          - paragraph [ref=e120]: 顶尖研究者会先补齐证据、反例、合规和复核机制，再写需求。以下四组标准已经固化为本站的研究约束。
+      - generic [ref=e121]:
+        - article [ref=e122]:
+          - generic [ref=e123]: "01"
+          - heading "专家会多做的事" [level=3] [ref=e124]
+          - list [ref=e125]:
+            - listitem [ref=e126]: 拆分使用者、付费者、决策者与风险承担者
+            - listitem [ref=e127]: 寻找退款、放弃和公益替代等反例
+            - listitem [ref=e128]: 进入现场计算取消、交通、售后与事故成本
+            - listitem [ref=e129]: 在看结果前写停止线和数据删除期限
+        - article [ref=e130]:
+          - generic [ref=e131]: "02"
+          - heading "必须取得的一手材料" [level=3] [ref=e132]
+          - list [ref=e133]:
+            - listitem [ref=e134]: 知情同意的访谈、照护日记与服务失败复盘
+            - listitem [ref=e135]: 预约、候诊、取消、支付、退款与投诉记录
+            - listitem [ref=e136]: 供应商合同、资质、报价、保险和排班
+            - listitem [ref=e137]: 政策原文、窗口书面答复和真实竞品下单
+        - article [ref=e138]:
+          - generic [ref=e139]: "03"
+          - heading "方法不是‘再叫一个 AI’" [level=3] [ref=e140]
+          - list [ref=e141]:
+            - listitem [ref=e142]: JTBD、服务蓝图、FMEA 与单位经济
+            - listitem [ref=e143]: 隐私影响评估、数据最小化与权限审查
+            - listitem [ref=e144]: 预注册阈值、对抗样例和人工校准评估集
+            - listitem [ref=e145]: 版本锁定、来源哈希、独立复核与重跑
+        - article [ref=e146]:
+          - generic [ref=e147]: "04"
+          - heading "结果凭什么可信" [level=3] [ref=e148]
+          - list [ref=e149]:
+            - listitem [ref=e150]: 真实支付、复购、取消和退款等行为证据
+            - listitem [ref=e151]: 原文有发布日期、调查时点和样本口径
+            - listitem [ref=e152]: 第二位研究者能复核原始材料与分歧
+            - listitem [ref=e153]: 固定 commit 和脱敏输入后，第三方可重跑
+      - generic [ref=e154]:
+        - paragraph [ref=e155]: 重写后的任务书 / 可直接执行
+        - paragraph [ref=e156]: 以成都/重庆为初始范围，只选择一个具体服务任务。取得 5 个付费相关家庭和 3 个交付方的一手材料，完成证据账本、服务蓝图、单位经济、合规清单、反例和停止线。AI 只做脱敏整理、候选假设、反方审查与留痕；医疗、心理、金融、法律决定由人和相应专业人员作出。最终必须能重放正常、超时和人工退回三条路径，并给出继续、修改或停止的明确结论。
+        - button "复制 30 分钟访谈提纲" [ref=e157] [cursor=pointer]
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - generic [ref=e163]:
+          - generic [ref=e164]: "03"
+          - text: AI 的四种用法
+        - generic [ref=e165]:
+          - heading "越往上，AI 越少替人决定。" [level=2] [ref=e166]
+          - paragraph [ref=e168]: 收入层级沿用你的思考框架，不当作薪酬研究。真正可迁移的是：从执行放大器，走向评估、反证与目标定义。
+      - generic [ref=e169]:
+        - tablist "AI 工作方式分层" [ref=e170]:
+          - tab "01 30–80w 把交付做扎实" [selected] [ref=e171] [cursor=pointer]:
+            - generic [ref=e172]: "01"
+            - strong [ref=e173]: 30–80w
+            - generic [ref=e174]: 把交付做扎实
+          - tab "02 100–300w 把实验跑成系统" [ref=e175] [cursor=pointer]:
+            - generic [ref=e176]: "02"
+            - strong [ref=e177]: 100–300w
+            - generic [ref=e178]: 把实验跑成系统
+          - tab "03 500w–千万 把标准定义清楚" [ref=e179] [cursor=pointer]:
+            - generic [ref=e180]: "03"
+            - strong [ref=e181]: 500w–千万
+            - generic [ref=e182]: 把标准定义清楚
+          - tab "04 上亿级 把下注放上沙盘" [ref=e183] [cursor=pointer]:
+            - generic [ref=e184]: "04"
+            - strong [ref=e185]: 上亿级
+            - generic [ref=e186]: 把下注放上沙盘
+        - article [ref=e187]:
+          - paragraph [ref=e188]: AI 是效率放大器
+          - heading "把交付做扎实" [level=3] [ref=e189]
+          - generic [ref=e190]:
+            - generic [ref=e191]:
+              - term [ref=e192]: 人守住什么
+              - definition [ref=e193]: 全量审核、访谈、合规与交付风险
+            - generic [ref=e194]:
+              - term [ref=e195]: 留下什么产物
+              - definition [ref=e196]: 转写、证据卡、服务蓝图、单均时间账
+          - paragraph [ref=e197]: 薪酬数字只是用户给定的思考分层，不是本研究核验的薪资报价。
+      - generic [ref=e198]:
+        - generic [ref=e199]: 你的优势不应写成“会用 AI”
+        - strong [ref=e200]: 访谈组织 × 服务蓝图 × 交互留痕 × 证据可视化 × 人审规则
+    - generic [ref=e201]:
+      - generic [ref=e202]:
+        - generic [ref=e203]:
+          - generic [ref=e204]: "04"
+          - text: 一个可恢复的验证闭环
+        - generic [ref=e205]:
+          - heading "AI 负责生成，人负责设计裁判。" [level=2] [ref=e206]
+          - paragraph [ref=e208]: 统一样题：成都子女为重庆独居母亲寻找复诊陪同。输入已脱敏；只做资料核对、路线提醒、非诊断性记录与家属回传。
+      - generic "机制示意：Intake到Evidence到Model Router到Draft + Critic到Human Input到Publish" [ref=e209]:
+        - generic [ref=e210]:
+          - generic [ref=e211]:
+            - generic [ref=e212]: "01"
+            - text: Intake
+          - generic [aria-hidden] [ref=e213]: →
+        - generic [ref=e214]:
+          - generic [ref=e215]:
+            - generic [ref=e216]: "02"
+            - text: Evidence
+          - generic [aria-hidden] [ref=e217]: →
+        - generic [ref=e218]:
+          - generic [ref=e219]:
+            - generic [ref=e220]: "03"
+            - text: Model Router
+          - generic [aria-hidden] [ref=e221]: →
+        - generic [ref=e222]:
+          - generic [ref=e223]:
+            - generic [ref=e224]: "04"
+            - text: Draft + Critic
+          - generic [aria-hidden] [ref=e225]: →
+        - generic [ref=e226]:
+          - generic [ref=e227]:
+            - generic [ref=e228]: "05"
+            - text: Human Input
+          - generic [aria-hidden] [ref=e229]: →
+        - generic [ref=e231]:
+          - generic [ref=e232]: "06"
+          - text: Publish
+      - generic [ref=e233]:
+        - tablist "执行路径" [ref=e234]:
+          - tab "正常执行" [selected] [ref=e235] [cursor=pointer]
+          - tab "模型超时" [ref=e236] [cursor=pointer]
+          - tab "人工退回" [ref=e237] [cursor=pointer]
+        - paragraph [ref=e238]: 真实本地模型生成 → 边界审查 → 人工批准 → 幂等发布
+        - generic [ref=e239]:
+          - generic "正常执行分步演示" [ref=e240]:
+            - button "查看步骤 1：Intake.saved" [ref=e241] [cursor=pointer]:
+              - generic [ref=e242]: "1"
+              - generic [ref=e243]: Intake.saved
+            - button "查看步骤 2：Local model" [ref=e244] [cursor=pointer]:
+              - generic [ref=e245]: "2"
+              - generic [ref=e246]: Local model
+            - button "查看步骤 3：Critic" [ref=e247] [cursor=pointer]:
+              - generic [ref=e248]: "3"
+              - generic [ref=e249]: Critic
+            - button "查看步骤 4：Human.approve" [ref=e250] [cursor=pointer]:
+              - generic [ref=e251]: "4"
+              - generic [ref=e252]: Human.approve
+            - button "查看步骤 5：Artifact.upserted" [ref=e253] [cursor=pointer]:
+              - generic [ref=e254]: "5"
+              - generic [ref=e255]: Artifact.upserted
+          - generic [ref=e256]:
+            - generic [ref=e257]:
+              - generic [ref=e258]: STEP 01 / 05
+              - generic [ref=e259]: LangGraph 1.3.3 · SQLite
+            - heading "Intake.saved" [level=3] [ref=e260]
+            - paragraph [ref=e261]: 保存脱敏输入与禁区，不保存完整病历或账户信息。
+          - generic [ref=e262]:
+            - button "上一步" [disabled] [ref=e263]
+            - button "下一步" [ref=e264] [cursor=pointer]
+      - generic [ref=e267]:
+        - article [ref=e268]:
+          - text: 失败也要留档
+          - heading "qwen3:4b" [level=3] [ref=e269]
+          - paragraph [ref=e270]: 两次内容基线都未通过：复述要求、输出被截断。技术调通，但内容不合格。
+          - strong [ref=e271]: FAIL / 保留原始结果
+        - article [ref=e272]:
+          - text: 换模后复验
+          - heading "qwen2.5-coder:7b" [level=3] [ref=e273]
+          - paragraph [ref=e274]: 单模型 5.361 秒通过三行基线；链路生成 4.701 秒。模拟远程超时后回退本地。
+          - strong [ref=e275]: PASS / 限定范围
+        - article [ref=e276]:
+          - text: 跨进程恢复
+          - generic [ref=e277]:
+            - generic [ref=e278]:
+              - term [ref=e279]: 研究
+              - definition [ref=e280]: 1 次
+            - generic [ref=e281]:
+              - term [ref=e282]: 修订
+              - definition [ref=e283]: 1 次
+            - generic [ref=e284]:
+              - term [ref=e285]: 发布
+              - definition [ref=e286]: 1 次
+          - paragraph [ref=e287]: start、return、approve 为三个独立进程。真实远程商业模型未验证。
+      - generic [ref=e288]:
+        - generic [ref=e289]: 最值得移植的一项机制
+        - strong [ref=e290]: Checkpointer + Human Input + 幂等产物写入
+        - paragraph [ref=e291]: 检查点保存现场，人审决定能不能继续，幂等确保恢复不会重复创建订单、重复发送或重复扣费。
+    - generic [ref=e292]:
+      - generic [ref=e293]:
+        - generic [ref=e294]:
+          - generic [ref=e295]: "05"
+          - text: GitHub 工具解剖室
+        - generic [ref=e296]:
+          - heading "20 个项目，不按 Stars 排队。" [level=2] [ref=e297]
+          - paragraph [ref=e299]: 检索于 2026-12-13。业务适配 40% / 本地远程 30% / 追踪恢复 20% / 维护许可 10%。合并重复仓库；不足 20 才给实际数量，本次核验 20 个。
+      - generic [ref=e300]:
+        - generic [ref=e301]: 主要查询
+        - paragraph [ref=e302]: family service opportunity validation workflow · AI agent local remote models human in the loop checkpoint · 家庭服务 机会验证 AI 工作流
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - generic [ref=e308]: 搜索项目
+          - textbox "搜索项目" [ref=e309]:
+            - /placeholder: 搜索项目、机制或用途…
+        - generic "项目筛选" [ref=e310]:
+          - button "全部 20" [ref=e311] [cursor=pointer]
+          - button "本机试跑" [ref=e312] [cursor=pointer]
+          - button "本地协同 ≥28" [ref=e313] [cursor=pointer]
+          - button "人审 / 恢复" [ref=e314] [cursor=pointer]
+      - table "排名总表 · 点击项目跳转到中文机制图与试跑指令" [ref=e316]:
+        - caption [ref=e317]: 排名总表 · 点击项目跳转到中文机制图与试跑指令
+        - rowgroup [ref=e318]:
+          - row [ref=e319]:
+            - columnheader "排名" [ref=e320]
+            - columnheader "项目" [ref=e321]
+            - columnheader "业务 /40" [ref=e322]
+            - columnheader "协同 /30" [ref=e323]
+            - columnheader "追踪 /20" [ref=e324]
+            - columnheader "维护 /10" [ref=e325]
+            - columnheader "总分" [ref=e326]
+            - columnheader "证据状态" [ref=e327]
+        - rowgroup [ref=e328]:
+          - row [ref=e329]:
+            - cell "#1" [ref=e330]
+            - cell "LangGraph 1.3.3" [ref=e331]:
+              - link "LangGraph" [ref=e332]:
+                - /url: "#project-1"
+              - generic [ref=e333]: 1.3.3
+            - cell "34" [ref=e334]
+            - cell "29" [ref=e335]
+            - cell "20" [ref=e336]
+            - cell "10" [ref=e337]
+            - cell [ref=e338]:
+              - strong [ref=e339]: "93"
+            - cell "实测通过（限定范围）" [ref=e340]
+          - row [ref=e341]:
+            - cell "#2" [ref=e342]
+            - cell "Dify 1.21.0" [ref=e343]:
+              - link "Dify" [ref=e344]:
+                - /url: "#project-2"
+              - generic [ref=e345]: 1.21.0
+            - cell "38" [ref=e346]
+            - cell "28" [ref=e347]
+            - cell "18" [ref=e348]
+            - cell "7" [ref=e349]
+            - cell [ref=e350]:
+              - strong [ref=e351]: "91"
+            - cell "实测受限" [ref=e352]
+          - row [ref=e353]:
+            - cell "#3" [ref=e354]
+            - cell "n8n repo n8n@3.5.6 / npm 版本需另核" [ref=e355]:
+              - link "n8n" [ref=e356]:
+                - /url: "#project-3"
+              - generic [ref=e357]: repo n8n@3.5.6 / npm 版本需另核
+            - cell "37" [ref=e358]
+            - cell "27" [ref=e359]
+            - cell "17" [ref=e360]
+            - cell "6" [ref=e361]
+            - cell [ref=e362]:
+              - strong [ref=e363]: "87"
+            - cell "实测受限" [ref=e364]
+          - row [ref=e365]:
+            - cell "#4" [ref=e366]
+            - cell "CrewAI 1.15.52" [ref=e367]:
+              - link "CrewAI" [ref=e368]:
+                - /url: "#project-4"
+              - generic [ref=e369]: 1.15.52
+            - cell "33" [ref=e370]
+            - cell "27" [ref=e371]
+            - cell "15" [ref=e372]
+            - cell "10" [ref=e373]
+            - cell [ref=e374]:
+              - strong [ref=e375]: "85"
+            - cell "源码或文档可见" [ref=e376]
+          - row [ref=e377]:
+            - cell "#5" [ref=e378]
+            - cell "Langfuse v4.98.0" [ref=e379]:
+              - link "Langfuse" [ref=e380]:
+                - /url: "#project-5"
+              - generic [ref=e381]: v4.98.0
+            - cell "28" [ref=e382]
+            - cell "29" [ref=e383]
+            - cell "20" [ref=e384]
+            - cell "7" [ref=e385]
+            - cell [ref=e386]:
+              - strong [ref=e387]: "84"
+            - cell "源码或文档可见" [ref=e388]
+          - row [ref=e389]:
+            - cell "#6" [ref=e390]
+            - cell "AnythingLLM v1.21.0" [ref=e391]:
+              - link "AnythingLLM" [ref=e392]:
+                - /url: "#project-6"
+              - generic [ref=e393]: v1.21.0
+            - cell "33" [ref=e394]
+            - cell "29" [ref=e395]
+            - cell "11" [ref=e396]
+            - cell "10" [ref=e397]
+            - cell [ref=e398]:
+              - strong [ref=e399]: "83"
+            - cell "源码或文档可见" [ref=e400]
+          - row [ref=e401]:
+            - cell "#7" [ref=e402]
+            - cell "Sim v0.9.79" [ref=e403]:
+              - link "Sim" [ref=e404]:
+                - /url: "#project-7"
+              - generic [ref=e405]: v0.9.79
+            - cell "34" [ref=e406]
+            - cell "25" [ref=e407]
+            - cell "13" [ref=e408]
+            - cell "10" [ref=e409]
+            - cell [ref=e410]:
+              - strong [ref=e411]: "82"
+            - cell "源码或文档可见" [ref=e412]
+          - row [ref=e413]:
+            - cell "#8" [ref=e414]
+            - cell "Kestra v2.1.0" [ref=e415]:
+              - link "Kestra" [ref=e416]:
+                - /url: "#project-8"
+              - generic [ref=e417]: v2.1.0
+            - cell "28" [ref=e418]
+            - cell "26" [ref=e419]
+            - cell "17" [ref=e420]
+            - cell "10" [ref=e421]
+            - cell [ref=e422]:
+              - strong [ref=e423]: "81"
+            - cell "源码或文档可见" [ref=e424]
+          - row [ref=e425]:
+            - cell "#9" [ref=e426]
+            - cell "LibreChat 无 release；commit bb78404" [ref=e427]:
+              - link "LibreChat" [ref=e428]:
+                - /url: "#project-9"
+              - generic [ref=e429]: 无 release；commit bb78404
+            - cell "31" [ref=e430]
+            - cell "27" [ref=e431]
+            - cell "12" [ref=e432]
+            - cell "10" [ref=e433]
+            - cell [ref=e434]:
+              - strong [ref=e435]: "80"
+            - cell "源码或文档可见" [ref=e436]
+          - row [ref=e437]:
+            - cell "#10" [ref=e438]
+            - cell "RAGFlow v1.1.0" [ref=e439]:
+              - link "RAGFlow" [ref=e440]:
+                - /url: "#project-10"
+              - generic [ref=e441]: v1.1.0
+            - cell "32" [ref=e442]
+            - cell "25" [ref=e443]
+            - cell "12" [ref=e444]
+            - cell "10" [ref=e445]
+            - cell [ref=e446]:
+              - strong [ref=e447]: "79"
+            - cell "源码或文档可见" [ref=e448]
+          - row [ref=e449]:
+            - cell "#11" [ref=e450]
+            - cell "Promptfoo 0.128.0" [ref=e451]:
+              - link "Promptfoo" [ref=e452]:
+                - /url: "#project-11"
+              - generic [ref=e453]: 0.128.0
+            - cell "24" [ref=e454]
+            - cell "29" [ref=e455]
+            - cell "15" [ref=e456]
+            - cell "10" [ref=e457]
+            - cell [ref=e458]:
+              - strong [ref=e459]: "78"
+            - cell "源码或文档可见" [ref=e460]
+          - row [ref=e461]:
+            - cell "#12" [ref=e462]
+            - cell "FastGPT v4.18.1" [ref=e463]:
+              - link "FastGPT" [ref=e464]:
+                - /url: "#project-12"
+              - generic [ref=e465]: v4.18.1
+            - cell "34" [ref=e466]
+            - cell "24" [ref=e467]
+            - cell "14" [ref=e468]
+            - cell "5" [ref=e469]
+            - cell [ref=e470]:
+              - strong [ref=e471]: "77"
+            - cell "源码或文档可见" [ref=e472]
+          - row [ref=e473]:
+            - cell "#13" [ref=e474]
+            - cell "Activepieces 0.94.0-hotfix.1" [ref=e475]:
+              - link "Activepieces" [ref=e476]:
+                - /url: "#project-13"
+              - generic [ref=e477]: 0.94.0-hotfix.1
+            - cell "32" [ref=e478]
+            - cell "22" [ref=e479]
+            - cell "15" [ref=e480]
+            - cell "7" [ref=e481]
+            - cell [ref=e482]:
+              - strong [ref=e483]: "76"
+            - cell "源码或文档可见" [ref=e484]
+          - row [ref=e485]:
+            - cell "#14" [ref=e486]
+            - cell "LiteLLM v1.113.4" [ref=e487]:
+              - link "LiteLLM" [ref=e488]:
+                - /url: "#project-14"
+              - generic [ref=e489]: v1.113.4
+            - cell "25" [ref=e490]
+            - cell "30" [ref=e491]
+            - cell "13" [ref=e492]
+            - cell "7" [ref=e493]
+            - cell [ref=e494]:
+              - strong [ref=e495]: "75"
+            - cell "源码或文档可见" [ref=e496]
+          - row [ref=e497]:
+            - cell "#15" [ref=e498]
+            - cell "LobeHub v2.3.9" [ref=e499]:
+              - link "LobeHub" [ref=e500]:
+                - /url: "#project-15"
+              - generic [ref=e501]: v2.3.9
+            - cell "32" [ref=e502]
+            - cell "25" [ref=e503]
+            - cell "11" [ref=e504]
+            - cell "6" [ref=e505]
+            - cell [ref=e506]:
+              - strong [ref=e507]: "74"
+            - cell "源码或文档可见" [ref=e508]
+          - row [ref=e509]:
+            - cell "#16" [ref=e510]
+            - cell "Open WebUI v0.14.0" [ref=e511]:
+              - link "Open WebUI" [ref=e512]:
+                - /url: "#project-16"
+              - generic [ref=e513]: v0.14.0
+            - cell "28" [ref=e514]
+            - cell "29" [ref=e515]
+            - cell "10" [ref=e516]
+            - cell "6" [ref=e517]
+            - cell [ref=e518]:
+              - strong [ref=e519]: "73"
+            - cell "源码或文档可见" [ref=e520]
+          - row [ref=e521]:
+            - cell "#17" [ref=e522]
+            - cell "Temporal v1.32.3" [ref=e523]:
+              - link "Temporal" [ref=e524]:
+                - /url: "#project-17"
+              - generic [ref=e525]: v1.32.3
+            - cell "23" [ref=e526]
+            - cell "19" [ref=e527]
+            - cell "20" [ref=e528]
+            - cell "10" [ref=e529]
+            - cell [ref=e530]:
+              - strong [ref=e531]: "72"
+            - cell "源码或文档可见" [ref=e532]
+          - row [ref=e533]:
+            - cell "#18" [ref=e534]
+            - cell "Flowise（历史参考） flowise@3.1.4 · 已归档" [ref=e535]:
+              - link "Flowise（历史参考）" [ref=e536]:
+                - /url: "#project-18"
+              - generic [ref=e537]: flowise@3.1.4 · 已归档
+            - cell "31" [ref=e538]
+            - cell "23" [ref=e539]
+            - cell "13" [ref=e540]
+            - cell "1" [ref=e541]
+            - cell [ref=e542]:
+              - strong [ref=e543]: "68"
+            - cell "源码或文档可见（已归档）" [ref=e544]
+          - row [ref=e545]:
+            - cell "#19" [ref=e546]
+            - cell "Ollama v0.40.22" [ref=e547]:
+              - link "Ollama" [ref=e548]:
+                - /url: "#project-19"
+              - generic [ref=e549]: v0.40.22
+            - cell "18" [ref=e550]
+            - cell "30" [ref=e551]
+            - cell "5" [ref=e552]
+            - cell "10" [ref=e553]
+            - cell [ref=e554]:
+              - strong [ref=e555]: "63"
+            - cell "源码或文档可见；本地 API 已实测" [ref=e556]
+          - row [ref=e557]:
+            - cell "#20" [ref=e558]
+            - cell "AutoGen（历史参考） python-v0.7.5 · 已归档" [ref=e559]:
+              - link "AutoGen（历史参考）" [ref=e560]:
+                - /url: "#project-20"
+              - generic [ref=e561]: python-v0.7.5 · 已归档
+            - cell "26" [ref=e562]
+            - cell "20" [ref=e563]
+            - cell "5" [ref=e564]
+            - cell "1" [ref=e565]
+            - cell [ref=e566]:
+              - strong [ref=e567]: "52"
+            - cell "源码或文档可见（已归档）" [ref=e568]
+      - paragraph [ref=e569]: 显示 20 / 20 个项目。每个项目均有中文机制示意；真实截图仅在能确认出处时展示。
+      - generic [ref=e570]:
+        - article [ref=e571]:
+          - generic [ref=e572]:
+            - generic [ref=e573]: "#01"
+            - generic [ref=e574]:
+              - heading "LangGraph" [level=3] [ref=e575]
+              - link "langchain-ai/langgraph" [ref=e576]:
+                - /url: https://github.com/langchain-ai/langgraph
+            - generic [ref=e581]:
+              - strong [ref=e582]: "93"
+              - generic [ref=e583]: /100
+          - generic [ref=e584]:
+            - generic [ref=e585]: 1.3.3
+            - generic [ref=e586]: commit 288f404
+            - generic [ref=e587]: 实测通过（限定范围）
+          - paragraph [ref=e588]: 状态机、人审与恢复底座
+          - generic "机制示意：家庭请求到模型路由到Critic到Human Input到发布/退回" [ref=e589]:
+            - generic [ref=e590]:
+              - generic [ref=e591]:
+                - generic [ref=e592]: "01"
+                - text: 家庭请求
+              - generic [aria-hidden] [ref=e593]: →
+            - generic [ref=e594]:
+              - generic [ref=e595]:
+                - generic [ref=e596]: "02"
+                - text: 模型路由
+              - generic [aria-hidden] [ref=e597]: →
+            - generic [ref=e598]:
+              - generic [ref=e599]:
+                - generic [ref=e600]: "03"
+                - text: Critic
+              - generic [aria-hidden] [ref=e601]: →
+            - generic [ref=e602]:
+              - generic [ref=e603]:
+                - generic [ref=e604]: "04"
+                - text: Human Input
+              - generic [aria-hidden] [ref=e605]: →
+            - generic [ref=e607]:
+              - generic [ref=e608]: "05"
+              - text: 发布/退回
+          - paragraph [ref=e609]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e610]:
+            - paragraph [ref=e611]:
+              - strong [ref=e612]: 核心机制
+              - text: 用 StateGraph 显式定义节点和条件边；Checkpointer 保存线程状态；interrupt 暂停，Command(resume) 在同一 thread_id 恢复。
+            - paragraph [ref=e613]:
+              - strong [ref=e614]: 最值得借用
+              - text: 把人工退回写成图中的一等状态，而不是在聊天里临时补一句。
+          - generic [ref=e615]:
+            - generic [ref=e616]:
+              - generic [ref=e617]: 客户端在哪
+              - text: 你的 Python/JS 应用
+            - generic [ref=e618]:
+              - generic [ref=e619]: 推理在哪
+              - text: 模型无关；可接 Ollama 或远程 SDK
+            - generic [ref=e620]:
+              - generic [ref=e621]: 如何交接
+              - text: 显式节点、条件边、子图
+            - generic [ref=e622]:
+              - generic [ref=e623]: 数据与产物
+              - text: SQLite/Postgres 检查点；本机实测 SQLite
+          - generic "LangGraph评分明细" [ref=e624]:
+            - generic [ref=e625]:
+              - generic [ref=e626]: 业务适配 /40
+              - strong [ref=e627]: "34"
+            - generic [ref=e628]:
+              - generic [ref=e629]: 本地远程 /30
+              - strong [ref=e630]: "29"
+            - generic [ref=e631]:
+              - generic [ref=e632]: 追踪恢复 /20
+              - strong [ref=e633]: "20"
+            - generic [ref=e634]:
+              - generic [ref=e635]: 维护许可 /10
+              - strong [ref=e636]: "10"
+          - paragraph [ref=e637]:
+            - strong [ref=e638]: 许可：
+            - text: MIT
+          - group [ref=e639]:
+            - generic "证据与可执行试跑 展开" [ref=e640] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e641]: 展开
+        - article [ref=e642]:
+          - generic [ref=e643]:
+            - generic [ref=e644]: "#02"
+            - generic [ref=e645]:
+              - heading "Dify" [level=3] [ref=e646]
+              - link "langgenius/dify" [ref=e647]:
+                - /url: https://github.com/langgenius/dify
+            - generic [ref=e652]:
+              - strong [ref=e653]: "91"
+              - generic [ref=e654]: /100
+          - generic [ref=e655]:
+            - generic [ref=e656]: 1.21.0
+            - generic [ref=e657]: commit 1d0521d
+            - generic [ref=e658]: 实测受限
+          - paragraph [ref=e659]: 低代码 AI 工作台与人审表单
+          - generic "机制示意：User Input到Generate Draft到Human Input到Regenerate到Approved Output" [ref=e660]:
+            - generic [ref=e661]:
+              - generic [ref=e662]:
+                - generic [ref=e663]: "01"
+                - text: User Input
+              - generic [aria-hidden] [ref=e664]: →
+            - generic [ref=e665]:
+              - generic [ref=e666]:
+                - generic [ref=e667]: "02"
+                - text: Generate Draft
+              - generic [aria-hidden] [ref=e668]: →
+            - generic [ref=e669]:
+              - generic [ref=e670]:
+                - generic [ref=e671]: "03"
+                - text: Human Input
+              - generic [aria-hidden] [ref=e672]: →
+            - generic [ref=e673]:
+              - generic [ref=e674]:
+                - generic [ref=e675]: "04"
+                - text: Regenerate
+              - generic [aria-hidden] [ref=e676]: →
+            - generic [ref=e678]:
+              - generic [ref=e679]: "05"
+              - text: Approved Output
+          - paragraph [ref=e680]: 机制示意 · 中文讲解保留产品控件英文名
+          - figure "Dify 官方文档 · Human Input · 2026-11-26 更新。这是官方文档界面，不是本机 1.21.0 实测截图。" [ref=e681]:
+            - img "Dify 官方 Human Input 工作流界面，包含 Approve、Regenerate、Apply Edit 与 Timeout 分支"
+          - generic [ref=e683]:
+            - paragraph [ref=e684]:
+              - strong [ref=e685]: 核心机制
+              - text: 可视化 Workflow/Chatflow 连接模型、RAG 和工具；Human Input 通过 Webapp/Email 请求人工输入，动作按钮决定分支，默认超时 3 天。
+            - paragraph [ref=e686]:
+              - strong [ref=e687]: 最值得借用
+              - text: 直接复用 Approve / Apply Edit / Regenerate / Timeout 四类分支。
+          - generic [ref=e688]:
+            - generic [ref=e689]:
+              - generic [ref=e690]: 客户端在哪
+              - text: 浏览器 + 自托管服务或 Dify Cloud
+            - generic [ref=e691]:
+              - generic [ref=e692]: 推理在哪
+              - text: 远程 Provider、自托管及 OpenAI 兼容模型
+            - generic [ref=e693]:
+              - generic [ref=e694]: 如何交接
+              - text: Workflow 节点；Agent 可作为其中一步
+            - generic [ref=e695]:
+              - generic [ref=e696]: 数据与产物
+              - text: 自托管数据库/对象存储；执行日志与人审表单
+          - generic "Dify评分明细" [ref=e697]:
+            - generic [ref=e698]:
+              - generic [ref=e699]: 业务适配 /40
+              - strong [ref=e700]: "38"
+            - generic [ref=e701]:
+              - generic [ref=e702]: 本地远程 /30
+              - strong [ref=e703]: "28"
+            - generic [ref=e704]:
+              - generic [ref=e705]: 追踪恢复 /20
+              - strong [ref=e706]: "18"
+            - generic [ref=e707]:
+              - generic [ref=e708]: 维护许可 /10
+              - strong [ref=e709]: "7"
+          - paragraph [ref=e710]:
+            - strong [ref=e711]: 许可：
+            - text: 自定义许可证，需查商用限制
+          - group [ref=e712]:
+            - generic "证据与可执行试跑 展开" [ref=e713] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e714]: 展开
+        - article [ref=e715]:
+          - generic [ref=e716]:
+            - generic [ref=e717]: "#03"
+            - generic [ref=e718]:
+              - heading "n8n" [level=3] [ref=e719]
+              - link "n8n-io/n8n" [ref=e720]:
+                - /url: https://github.com/n8n-io/n8n
+            - generic [ref=e725]:
+              - strong [ref=e726]: "87"
+              - generic [ref=e727]: /100
+          - generic [ref=e728]:
+            - generic [ref=e729]: repo n8n@3.5.6 / npm 版本需另核
+            - generic [ref=e730]: commit 62f9362
+            - generic [ref=e731]: 实测受限
+          - paragraph [ref=e732]: 业务集成、执行记录与失败重试
+          - generic "机制示意：Trigger到AI/HTTP到业务写入到失败节点到Retry / Waiting" [ref=e733]:
+            - generic [ref=e734]:
+              - generic [ref=e735]:
+                - generic [ref=e736]: "01"
+                - text: Trigger
+              - generic [aria-hidden] [ref=e737]: →
+            - generic [ref=e738]:
+              - generic [ref=e739]:
+                - generic [ref=e740]: "02"
+                - text: AI/HTTP
+              - generic [aria-hidden] [ref=e741]: →
+            - generic [ref=e742]:
+              - generic [ref=e743]:
+                - generic [ref=e744]: "03"
+                - text: 业务写入
+              - generic [aria-hidden] [ref=e745]: →
+            - generic [ref=e746]:
+              - generic [ref=e747]:
+                - generic [ref=e748]: "04"
+                - text: 失败节点
+              - generic [aria-hidden] [ref=e749]: →
+            - generic [ref=e751]:
+              - generic [ref=e752]: "05"
+              - text: Retry / Waiting
+          - paragraph [ref=e753]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e754]:
+            - paragraph [ref=e755]:
+              - strong [ref=e756]: 核心机制
+              - text: 可视化节点连接业务系统和 AI；Executions 保留节点结果，失败重试从保存状态继续，但失败节点内部已处理条目可能重复。
+            - paragraph [ref=e757]:
+              - strong [ref=e758]: 最值得借用
+              - text: 把外部写入改成 Append or Update / Insert or Update，防止重试重复建单。
+          - generic [ref=e759]:
+            - generic [ref=e760]:
+              - generic [ref=e761]: 客户端在哪
+              - text: 浏览器编辑器 + 自托管或 Cloud
+            - generic [ref=e762]:
+              - generic [ref=e763]: 推理在哪
+              - text: 通过 AI 节点/HTTP 接本地或远程模型
+            - generic [ref=e764]:
+              - generic [ref=e765]: 如何交接
+              - text: 节点、子工作流、Webhook
+            - generic [ref=e766]:
+              - generic [ref=e767]: 数据与产物
+              - text: 执行历史与节点数据；删除 workflow 会删除历史
+          - generic "n8n评分明细" [ref=e768]:
+            - generic [ref=e769]:
+              - generic [ref=e770]: 业务适配 /40
+              - strong [ref=e771]: "37"
+            - generic [ref=e772]:
+              - generic [ref=e773]: 本地远程 /30
+              - strong [ref=e774]: "27"
+            - generic [ref=e775]:
+              - generic [ref=e776]: 追踪恢复 /20
+              - strong [ref=e777]: "17"
+            - generic [ref=e778]:
+              - generic [ref=e779]: 维护许可 /10
+              - strong [ref=e780]: "6"
+          - paragraph [ref=e781]:
+            - strong [ref=e782]: 许可：
+            - text: fair-code，非宽松 OSI 许可
+          - group [ref=e783]:
+            - generic "证据与可执行试跑 展开" [ref=e784] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e785]: 展开
+        - article [ref=e786]:
+          - generic [ref=e787]:
+            - generic [ref=e788]: "#04"
+            - generic [ref=e789]:
+              - heading "CrewAI" [level=3] [ref=e790]
+              - link "crewAIInc/crewAI" [ref=e791]:
+                - /url: https://github.com/crewAIInc/crewAI
+            - generic [ref=e796]:
+              - strong [ref=e797]: "85"
+              - generic [ref=e798]: /100
+          - generic [ref=e799]:
+            - generic [ref=e800]: 1.15.52
+            - generic [ref=e801]: commit a3bed5b
+            - generic [ref=e802]: 源码或文档可见
+          - paragraph [ref=e803]: 角色分工与事件驱动 Flow
+          - generic "机制示意：Research Crew到MarketState到Router到Human Review到Flow Output" [ref=e804]:
+            - generic [ref=e805]:
+              - generic [ref=e806]:
+                - generic [ref=e807]: "01"
+                - text: Research Crew
+              - generic [aria-hidden] [ref=e808]: →
+            - generic [ref=e809]:
+              - generic [ref=e810]:
+                - generic [ref=e811]: "02"
+                - text: MarketState
+              - generic [aria-hidden] [ref=e812]: →
+            - generic [ref=e813]:
+              - generic [ref=e814]:
+                - generic [ref=e815]: "03"
+                - text: Router
+              - generic [aria-hidden] [ref=e816]: →
+            - generic [ref=e817]:
+              - generic [ref=e818]:
+                - generic [ref=e819]: "04"
+                - text: Human Review
+              - generic [aria-hidden] [ref=e820]: →
+            - generic [ref=e822]:
+              - generic [ref=e823]: "05"
+              - text: Flow Output
+          - paragraph [ref=e824]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e825]:
+            - paragraph [ref=e826]:
+              - strong [ref=e827]: 核心机制
+              - text: Crews 组织研究员、审查员等角色；Flows 用状态、router 和 listen 控制步骤；支持人工输入与 checkpointing。
+            - paragraph [ref=e828]:
+              - strong [ref=e829]: 最值得借用
+              - text: 角色可以协作，但目标函数、停止线和最终验收仍由人定义。
+          - generic [ref=e830]:
+            - generic [ref=e831]:
+              - generic [ref=e832]: 客户端在哪
+              - text: Python 应用；AMP 提供商业控制面
+            - generic [ref=e833]:
+              - generic [ref=e834]: 推理在哪
+              - text: OpenAI 等远程模型；Ollama/LM Studio
+            - generic [ref=e835]:
+              - generic [ref=e836]: 如何交接
+              - text: Crew 委派 + Flow 路由
+            - generic [ref=e837]:
+              - generic [ref=e838]: 数据与产物
+              - text: Flow 状态与 checkpoint；实时 traces 主要看 AMP
+          - generic "CrewAI评分明细" [ref=e839]:
+            - generic [ref=e840]:
+              - generic [ref=e841]: 业务适配 /40
+              - strong [ref=e842]: "33"
+            - generic [ref=e843]:
+              - generic [ref=e844]: 本地远程 /30
+              - strong [ref=e845]: "27"
+            - generic [ref=e846]:
+              - generic [ref=e847]: 追踪恢复 /20
+              - strong [ref=e848]: "15"
+            - generic [ref=e849]:
+              - generic [ref=e850]: 维护许可 /10
+              - strong [ref=e851]: "10"
+          - paragraph [ref=e852]:
+            - strong [ref=e853]: 许可：
+            - text: MIT
+          - group [ref=e854]:
+            - generic "证据与可执行试跑 展开" [ref=e855] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e856]: 展开
+        - article [ref=e857]:
+          - generic [ref=e858]:
+            - generic [ref=e859]: "#05"
+            - generic [ref=e860]:
+              - heading "Langfuse" [level=3] [ref=e861]
+              - link "langfuse/langfuse" [ref=e862]:
+                - /url: https://github.com/langfuse/langfuse
+            - generic [ref=e867]:
+              - strong [ref=e868]: "84"
+              - generic [ref=e869]: /100
+          - generic [ref=e870]:
+            - generic [ref=e871]: v4.98.0
+            - generic [ref=e872]: commit 370bd76
+            - generic [ref=e873]: 源码或文档可见
+          - paragraph [ref=e874]: 调用链、评估与成本观测
+          - generic "机制示意：Agent Run到Trace到Dataset到Eval到Prompt/模型迭代" [ref=e875]:
+            - generic [ref=e876]:
+              - generic [ref=e877]:
+                - generic [ref=e878]: "01"
+                - text: Agent Run
+              - generic [aria-hidden] [ref=e879]: →
+            - generic [ref=e880]:
+              - generic [ref=e881]:
+                - generic [ref=e882]: "02"
+                - text: Trace
+              - generic [aria-hidden] [ref=e883]: →
+            - generic [ref=e884]:
+              - generic [ref=e885]:
+                - generic [ref=e886]: "03"
+                - text: Dataset
+              - generic [aria-hidden] [ref=e887]: →
+            - generic [ref=e888]:
+              - generic [ref=e889]:
+                - generic [ref=e890]: "04"
+                - text: Eval
+              - generic [aria-hidden] [ref=e891]: →
+            - generic [ref=e893]:
+              - generic [ref=e894]: "05"
+              - text: Prompt/模型迭代
+          - paragraph [ref=e895]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e896]:
+            - paragraph [ref=e897]:
+              - strong [ref=e898]: 核心机制
+              - text: SDK/OpenTelemetry 采集 Trace；Datasets、Experiments、人工标注和 LLM-as-a-Judge 形成质量回路。
+            - paragraph [ref=e899]:
+              - strong [ref=e900]: 最值得借用
+              - text: 每次模型输出都能回到输入、版本、延迟、成本和人工评分。
+          - generic [ref=e901]:
+            - generic [ref=e902]:
+              - generic [ref=e903]: 客户端在哪
+              - text: 你的应用埋点 + Langfuse UI
+            - generic [ref=e904]:
+              - generic [ref=e905]: 推理在哪
+              - text: 模型无关；可经 Gateway 接本地/远程模型
+            - generic [ref=e906]:
+              - generic [ref=e907]: 如何交接
+              - text: 不编排 Agent，只观测和评估
+            - generic [ref=e908]:
+              - generic [ref=e909]: 数据与产物
+              - text: 自托管或 Cloud；Trace/Dataset/Score
+          - generic "Langfuse评分明细" [ref=e910]:
+            - generic [ref=e911]:
+              - generic [ref=e912]: 业务适配 /40
+              - strong [ref=e913]: "28"
+            - generic [ref=e914]:
+              - generic [ref=e915]: 本地远程 /30
+              - strong [ref=e916]: "29"
+            - generic [ref=e917]:
+              - generic [ref=e918]: 追踪恢复 /20
+              - strong [ref=e919]: "20"
+            - generic [ref=e920]:
+              - generic [ref=e921]: 维护许可 /10
+              - strong [ref=e922]: "7"
+          - paragraph [ref=e923]:
+            - strong [ref=e924]: 许可：
+            - text: MIT（ee 目录除外）
+          - group [ref=e925]:
+            - generic "证据与可执行试跑 展开" [ref=e926] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e927]: 展开
+        - article [ref=e928]:
+          - generic [ref=e929]:
+            - generic [ref=e930]: "#06"
+            - generic [ref=e931]:
+              - heading "AnythingLLM" [level=3] [ref=e932]
+              - link "Mintplex-Labs/anything-llm" [ref=e933]:
+                - /url: https://github.com/Mintplex-Labs/anything-llm
+            - generic [ref=e938]:
+              - strong [ref=e939]: "83"
+              - generic [ref=e940]: /100
+          - generic [ref=e941]:
+            - generic [ref=e942]: v1.21.0
+            - generic [ref=e943]: commit 53ac223
+            - generic [ref=e944]: 源码或文档可见
+          - paragraph [ref=e945]: 本地优先的知识库与桌面 Agent
+          - generic "机制示意：本地文档到Workspace到模型路由到Agent Skill到引用回答" [ref=e946]:
+            - generic [ref=e947]:
+              - generic [ref=e948]:
+                - generic [ref=e949]: "01"
+                - text: 本地文档
+              - generic [aria-hidden] [ref=e950]: →
+            - generic [ref=e951]:
+              - generic [ref=e952]:
+                - generic [ref=e953]: "02"
+                - text: Workspace
+              - generic [aria-hidden] [ref=e954]: →
+            - generic [ref=e955]:
+              - generic [ref=e956]:
+                - generic [ref=e957]: "03"
+                - text: 模型路由
+              - generic [aria-hidden] [ref=e958]: →
+            - generic [ref=e959]:
+              - generic [ref=e960]:
+                - generic [ref=e961]: "04"
+                - text: Agent Skill
+              - generic [aria-hidden] [ref=e962]: →
+            - generic [ref=e964]:
+              - generic [ref=e965]: "05"
+              - text: 引用回答
+          - paragraph [ref=e966]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e967]:
+            - paragraph [ref=e968]:
+              - strong [ref=e969]: 核心机制
+              - text: Workspace 管理文档与聊天；桌面/Docker 接本地或云模型；Agent Flows、Skills、定时任务和动态模型路由。
+            - paragraph [ref=e970]:
+              - strong [ref=e971]: 最值得借用
+              - text: 把家庭原始材料按 Workspace 隔离，默认本地向量库并关闭遥测。
+          - generic [ref=e972]:
+            - generic [ref=e973]:
+              - generic [ref=e974]: 客户端在哪
+              - text: macOS/Windows/Linux 桌面或自托管
+            - generic [ref=e975]:
+              - generic [ref=e976]: 推理在哪
+              - text: 内置本地引擎、Ollama、云 Provider
+            - generic [ref=e977]:
+              - generic [ref=e978]: 如何交接
+              - text: Workspace Agent / Agent Flows
+            - generic [ref=e979]:
+              - generic [ref=e980]: 数据与产物
+              - text: 本地 LanceDB 与文档目录；外部服务另计
+          - generic "AnythingLLM评分明细" [ref=e981]:
+            - generic [ref=e982]:
+              - generic [ref=e983]: 业务适配 /40
+              - strong [ref=e984]: "33"
+            - generic [ref=e985]:
+              - generic [ref=e986]: 本地远程 /30
+              - strong [ref=e987]: "29"
+            - generic [ref=e988]:
+              - generic [ref=e989]: 追踪恢复 /20
+              - strong [ref=e990]: "11"
+            - generic [ref=e991]:
+              - generic [ref=e992]: 维护许可 /10
+              - strong [ref=e993]: "10"
+          - paragraph [ref=e994]:
+            - strong [ref=e995]: 许可：
+            - text: MIT
+          - group [ref=e996]:
+            - generic "证据与可执行试跑 展开" [ref=e997] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e998]: 展开
+        - article [ref=e999]:
+          - generic [ref=e1000]:
+            - generic [ref=e1001]: "#07"
+            - generic [ref=e1002]:
+              - heading "Sim" [level=3] [ref=e1003]
+              - link "simstudioai/sim" [ref=e1004]:
+                - /url: https://github.com/simstudioai/sim
+            - generic [ref=e1009]:
+              - strong [ref=e1010]: "82"
+              - generic [ref=e1011]: /100
+          - generic [ref=e1012]:
+            - generic [ref=e1013]: v0.9.79
+            - generic [ref=e1014]: commit e5d924c
+            - generic [ref=e1015]: 源码或文档可见
+          - paragraph [ref=e1016]: 轻量可视化 Agent Workflow
+          - generic "机制示意：Trigger到Agent Block到Tool到Run Log到Output" [ref=e1017]:
+            - generic [ref=e1018]:
+              - generic [ref=e1019]:
+                - generic [ref=e1020]: "01"
+                - text: Trigger
+              - generic [aria-hidden] [ref=e1021]: →
+            - generic [ref=e1022]:
+              - generic [ref=e1023]:
+                - generic [ref=e1024]: "02"
+                - text: Agent Block
+              - generic [aria-hidden] [ref=e1025]: →
+            - generic [ref=e1026]:
+              - generic [ref=e1027]:
+                - generic [ref=e1028]: "03"
+                - text: Tool
+              - generic [aria-hidden] [ref=e1029]: →
+            - generic [ref=e1030]:
+              - generic [ref=e1031]:
+                - generic [ref=e1032]: "04"
+                - text: Run Log
+              - generic [aria-hidden] [ref=e1033]: →
+            - generic [ref=e1035]:
+              - generic [ref=e1036]: "05"
+              - text: Output
+          - paragraph [ref=e1037]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1038]:
+            - paragraph [ref=e1039]:
+              - strong [ref=e1040]: 核心机制
+              - text: 可视化、对话或代码构建 Agent；监控 runs、logs、schedules；提供 Ollama Compose 入口。
+            - paragraph [ref=e1041]:
+              - strong [ref=e1042]: 最值得借用
+              - text: 快速画出业务闭环，但 HITL 与恢复必须另行验证，不能从日志推断。
+          - generic [ref=e1043]:
+            - generic [ref=e1044]:
+              - generic [ref=e1045]: 客户端在哪
+              - text: 浏览器/桌面 + 自托管或 Cloud
+            - generic [ref=e1046]:
+              - generic [ref=e1047]: 推理在哪
+              - text: 主要 LLM 与本地模型入口
+            - generic [ref=e1048]:
+              - generic [ref=e1049]: 如何交接
+              - text: 可视化 Workflow
+            - generic [ref=e1050]:
+              - generic [ref=e1051]: 数据与产物
+              - text: 自托管数据与运行日志；恢复语义待核
+          - generic "Sim评分明细" [ref=e1052]:
+            - generic [ref=e1053]:
+              - generic [ref=e1054]: 业务适配 /40
+              - strong [ref=e1055]: "34"
+            - generic [ref=e1056]:
+              - generic [ref=e1057]: 本地远程 /30
+              - strong [ref=e1058]: "25"
+            - generic [ref=e1059]:
+              - generic [ref=e1060]: 追踪恢复 /20
+              - strong [ref=e1061]: "13"
+            - generic [ref=e1062]:
+              - generic [ref=e1063]: 维护许可 /10
+              - strong [ref=e1064]: "10"
+          - paragraph [ref=e1065]:
+            - strong [ref=e1066]: 许可：
+            - text: Apache-2.0
+          - group [ref=e1067]:
+            - generic "证据与可执行试跑 展开" [ref=e1068] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1069]: 展开
+        - article [ref=e1070]:
+          - generic [ref=e1071]:
+            - generic [ref=e1072]: "#08"
+            - generic [ref=e1073]:
+              - heading "Kestra" [level=3] [ref=e1074]
+              - link "kestra-io/kestra" [ref=e1075]:
+                - /url: https://github.com/kestra-io/kestra
+            - generic [ref=e1080]:
+              - strong [ref=e1081]: "81"
+              - generic [ref=e1082]: /100
+          - generic [ref=e1083]:
+            - generic [ref=e1084]: v2.1.0
+            - generic [ref=e1085]: commit e2e3400
+            - generic [ref=e1086]: 源码或文档可见
+          - paragraph [ref=e1087]: 声明式业务与 AI 编排
+          - generic "机制示意：YAML Flow到AI Task到Retry到Artifact到通知" [ref=e1088]:
+            - generic [ref=e1089]:
+              - generic [ref=e1090]:
+                - generic [ref=e1091]: "01"
+                - text: YAML Flow
+              - generic [aria-hidden] [ref=e1092]: →
+            - generic [ref=e1093]:
+              - generic [ref=e1094]:
+                - generic [ref=e1095]: "02"
+                - text: AI Task
+              - generic [aria-hidden] [ref=e1096]: →
+            - generic [ref=e1097]:
+              - generic [ref=e1098]:
+                - generic [ref=e1099]: "03"
+                - text: Retry
+              - generic [aria-hidden] [ref=e1100]: →
+            - generic [ref=e1101]:
+              - generic [ref=e1102]:
+                - generic [ref=e1103]: "04"
+                - text: Artifact
+              - generic [aria-hidden] [ref=e1104]: →
+            - generic [ref=e1106]:
+              - generic [ref=e1107]: "05"
+              - text: 通知
+          - paragraph [ref=e1108]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1109]:
+            - paragraph [ref=e1110]:
+              - strong [ref=e1111]: 核心机制
+              - text: YAML 同时驱动 UI/API/CI；支持 AI Agent/RAG、Ollama、retries、timeout 和错误处理。
+            - paragraph [ref=e1112]:
+              - strong [ref=e1113]: 最值得借用
+              - text: 流程定义进 Git，让每次变更有版本、有审查、可回滚。
+          - generic [ref=e1114]:
+            - generic [ref=e1115]:
+              - generic [ref=e1116]: 客户端在哪
+              - text: Web UI + 控制平面/Worker
+            - generic [ref=e1117]:
+              - generic [ref=e1118]: 推理在哪
+              - text: 插件调用 OpenAI、Gemini、Ollama 等
+            - generic [ref=e1119]:
+              - generic [ref=e1120]: 如何交接
+              - text: 声明式 tasks、triggers、subflows
+            - generic [ref=e1121]:
+              - generic [ref=e1122]: 数据与产物
+              - text: 执行输出与 artifacts；企业日志能力另核
+          - generic "Kestra评分明细" [ref=e1123]:
+            - generic [ref=e1124]:
+              - generic [ref=e1125]: 业务适配 /40
+              - strong [ref=e1126]: "28"
+            - generic [ref=e1127]:
+              - generic [ref=e1128]: 本地远程 /30
+              - strong [ref=e1129]: "26"
+            - generic [ref=e1130]:
+              - generic [ref=e1131]: 追踪恢复 /20
+              - strong [ref=e1132]: "17"
+            - generic [ref=e1133]:
+              - generic [ref=e1134]: 维护许可 /10
+              - strong [ref=e1135]: "10"
+          - paragraph [ref=e1136]:
+            - strong [ref=e1137]: 许可：
+            - text: Apache-2.0
+          - group [ref=e1138]:
+            - generic "证据与可执行试跑 展开" [ref=e1139] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1140]: 展开
+        - article [ref=e1141]:
+          - generic [ref=e1142]:
+            - generic [ref=e1143]: "#09"
+            - generic [ref=e1144]:
+              - heading "LibreChat" [level=3] [ref=e1145]
+              - link "LibreChat-AI/LibreChat" [ref=e1146]:
+                - /url: https://github.com/LibreChat-AI/LibreChat
+            - generic [ref=e1151]:
+              - strong [ref=e1152]: "80"
+              - generic [ref=e1153]: /100
+          - generic [ref=e1154]:
+            - generic [ref=e1155]: 无 release；commit bb78404
+            - generic [ref=e1156]: commit bb78404
+            - generic [ref=e1157]: 源码或文档可见
+          - paragraph [ref=e1158]: 统一多模型客户端与 Subagents
+          - generic "机制示意：用户到主 Agent到Subagent到MCP 工具到会话产物" [ref=e1159]:
+            - generic [ref=e1160]:
+              - generic [ref=e1161]:
+                - generic [ref=e1162]: "01"
+                - text: 用户
+              - generic [aria-hidden] [ref=e1163]: →
+            - generic [ref=e1164]:
+              - generic [ref=e1165]:
+                - generic [ref=e1166]: "02"
+                - text: 主 Agent
+              - generic [aria-hidden] [ref=e1167]: →
+            - generic [ref=e1168]:
+              - generic [ref=e1169]:
+                - generic [ref=e1170]: "03"
+                - text: Subagent
+              - generic [aria-hidden] [ref=e1171]: →
+            - generic [ref=e1172]:
+              - generic [ref=e1173]:
+                - generic [ref=e1174]: "04"
+                - text: MCP 工具
+              - generic [aria-hidden] [ref=e1175]: →
+            - generic [ref=e1177]:
+              - generic [ref=e1178]: "05"
+              - text: 会话产物
+          - paragraph [ref=e1179]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1180]:
+            - paragraph [ref=e1181]:
+              - strong [ref=e1182]: 核心机制
+              - text: 统一接入云模型和本地模型，提供 Agents、Subagents、MCP、Skills 与多用户访问。
+            - paragraph [ref=e1183]:
+              - strong [ref=e1184]: 最值得借用
+              - text: 研究、红队、复核使用不同 Agent 配置，但共享同一份受控证据。
+          - generic [ref=e1185]:
+            - generic [ref=e1186]:
+              - generic [ref=e1187]: 客户端在哪
+              - text: 浏览器 + 自托管服务
+            - generic [ref=e1188]:
+              - generic [ref=e1189]: 推理在哪
+              - text: OpenAI/Claude/Gemini/DeepSeek/本地模型
+            - generic [ref=e1190]:
+              - generic [ref=e1191]: 如何交接
+              - text: Agents 与 Subagents
+            - generic [ref=e1192]:
+              - generic [ref=e1193]: 数据与产物
+              - text: 自托管会话与文件；具体备份策略另核
+          - generic "LibreChat评分明细" [ref=e1194]:
+            - generic [ref=e1195]:
+              - generic [ref=e1196]: 业务适配 /40
+              - strong [ref=e1197]: "31"
+            - generic [ref=e1198]:
+              - generic [ref=e1199]: 本地远程 /30
+              - strong [ref=e1200]: "27"
+            - generic [ref=e1201]:
+              - generic [ref=e1202]: 追踪恢复 /20
+              - strong [ref=e1203]: "12"
+            - generic [ref=e1204]:
+              - generic [ref=e1205]: 维护许可 /10
+              - strong [ref=e1206]: "10"
+          - paragraph [ref=e1207]:
+            - strong [ref=e1208]: 许可：
+            - text: MIT
+          - group [ref=e1209]:
+            - generic "证据与可执行试跑 展开" [ref=e1210] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1211]: 展开
+        - article [ref=e1212]:
+          - generic [ref=e1213]:
+            - generic [ref=e1214]: "#10"
+            - generic [ref=e1215]:
+              - heading "RAGFlow" [level=3] [ref=e1216]
+              - link "infiniflow/ragflow" [ref=e1217]:
+                - /url: https://github.com/infiniflow/ragflow
+            - generic [ref=e1222]:
+              - strong [ref=e1223]: "79"
+              - generic [ref=e1224]: /100
+          - generic [ref=e1225]:
+            - generic [ref=e1226]: v1.1.0
+            - generic [ref=e1227]: commit c33cf3d
+            - generic [ref=e1228]: 源码或文档可见
+          - paragraph [ref=e1229]: 文档解析、引用与 Agent 上下文
+          - generic "机制示意：原始文档到Chunks到Retrieval到Agent到引用答案" [ref=e1230]:
+            - generic [ref=e1231]:
+              - generic [ref=e1232]:
+                - generic [ref=e1233]: "01"
+                - text: 原始文档
+              - generic [aria-hidden] [ref=e1234]: →
+            - generic [ref=e1235]:
+              - generic [ref=e1236]:
+                - generic [ref=e1237]: "02"
+                - text: Chunks
+              - generic [aria-hidden] [ref=e1238]: →
+            - generic [ref=e1239]:
+              - generic [ref=e1240]:
+                - generic [ref=e1241]: "03"
+                - text: Retrieval
+              - generic [aria-hidden] [ref=e1242]: →
+            - generic [ref=e1243]:
+              - generic [ref=e1244]:
+                - generic [ref=e1245]: "04"
+                - text: Agent
+              - generic [aria-hidden] [ref=e1246]: →
+            - generic [ref=e1248]:
+              - generic [ref=e1249]: "05"
+              - text: 引用答案
+          - paragraph [ref=e1250]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1251]:
+            - paragraph [ref=e1252]:
+              - strong [ref=e1253]: 核心机制
+              - text: 以文档解析和 RAG 为核心，向 Agent 提供可追溯上下文；支持自托管和桌面工程。
+            - paragraph [ref=e1254]:
+              - strong [ref=e1255]: 最值得借用
+              - text: 政策原文与访谈证据分开建库，回答必须回到具体引用。
+          - generic [ref=e1256]:
+            - generic [ref=e1257]:
+              - generic [ref=e1258]: 客户端在哪
+              - text: Web/桌面 + 自托管服务
+            - generic [ref=e1259]:
+              - generic [ref=e1260]: 推理在哪
+              - text: 通过配置接模型服务；具体 Provider 按版本核对
+            - generic [ref=e1261]:
+              - generic [ref=e1262]: 如何交接
+              - text: Agent 与检索工作流
+            - generic [ref=e1263]:
+              - generic [ref=e1264]: 数据与产物
+              - text: 数据集、chunks、向量与自托管存储
+          - generic "RAGFlow评分明细" [ref=e1265]:
+            - generic [ref=e1266]:
+              - generic [ref=e1267]: 业务适配 /40
+              - strong [ref=e1268]: "32"
+            - generic [ref=e1269]:
+              - generic [ref=e1270]: 本地远程 /30
+              - strong [ref=e1271]: "25"
+            - generic [ref=e1272]:
+              - generic [ref=e1273]: 追踪恢复 /20
+              - strong [ref=e1274]: "12"
+            - generic [ref=e1275]:
+              - generic [ref=e1276]: 维护许可 /10
+              - strong [ref=e1277]: "10"
+          - paragraph [ref=e1278]:
+            - strong [ref=e1279]: 许可：
+            - text: Apache-2.0
+          - group [ref=e1280]:
+            - generic "证据与可执行试跑 展开" [ref=e1281] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1282]: 展开
+        - article [ref=e1283]:
+          - generic [ref=e1284]:
+            - generic [ref=e1285]: "#11"
+            - generic [ref=e1286]:
+              - heading "Promptfoo" [level=3] [ref=e1287]
+              - link "promptfoo/promptfoo" [ref=e1288]:
+                - /url: https://github.com/promptfoo/promptfoo
+            - generic [ref=e1293]:
+              - strong [ref=e1294]: "78"
+              - generic [ref=e1295]: /100
+          - generic [ref=e1296]:
+            - generic [ref=e1297]: 0.128.0
+            - generic [ref=e1298]: commit b6605dd
+            - generic [ref=e1299]: 源码或文档可见
+          - paragraph [ref=e1300]: 模型对照、断言与红队质量门禁
+          - generic "机制示意：测试集到多模型到Assertions到Red Team到CI 门禁" [ref=e1301]:
+            - generic [ref=e1302]:
+              - generic [ref=e1303]:
+                - generic [ref=e1304]: "01"
+                - text: 测试集
+              - generic [aria-hidden] [ref=e1305]: →
+            - generic [ref=e1306]:
+              - generic [ref=e1307]:
+                - generic [ref=e1308]: "02"
+                - text: 多模型
+              - generic [aria-hidden] [ref=e1309]: →
+            - generic [ref=e1310]:
+              - generic [ref=e1311]:
+                - generic [ref=e1312]: "03"
+                - text: Assertions
+              - generic [aria-hidden] [ref=e1313]: →
+            - generic [ref=e1314]:
+              - generic [ref=e1315]:
+                - generic [ref=e1316]: "04"
+                - text: Red Team
+              - generic [aria-hidden] [ref=e1317]: →
+            - generic [ref=e1319]:
+              - generic [ref=e1320]: "05"
+              - text: CI 门禁
+          - paragraph [ref=e1321]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1322]:
+            - paragraph [ref=e1323]:
+              - strong [ref=e1324]: 核心机制
+              - text: 同一测试集比较多个 Provider；用断言检查格式、事实与风险；结果可进入 CI。
+            - paragraph [ref=e1325]:
+              - strong [ref=e1326]: 最值得借用
+              - text: 把“内容是否合格”从感觉变成 160 字、三行、禁收益承诺等断言。
+          - generic [ref=e1327]:
+            - generic [ref=e1328]:
+              - generic [ref=e1329]: 客户端在哪
+              - text: 本地 CLI/Node 库 + 可选自托管 UI
+            - generic [ref=e1330]:
+              - generic [ref=e1331]: 推理在哪
+              - text: Ollama 与多家云模型
+            - generic [ref=e1332]:
+              - generic [ref=e1333]: 如何交接
+              - text: 不做业务编排，只做评估
+            - generic [ref=e1334]:
+              - generic [ref=e1335]: 数据与产物
+              - text: 本地评估结果；团队共享取决于部署
+          - generic "Promptfoo评分明细" [ref=e1336]:
+            - generic [ref=e1337]:
+              - generic [ref=e1338]: 业务适配 /40
+              - strong [ref=e1339]: "24"
+            - generic [ref=e1340]:
+              - generic [ref=e1341]: 本地远程 /30
+              - strong [ref=e1342]: "29"
+            - generic [ref=e1343]:
+              - generic [ref=e1344]: 追踪恢复 /20
+              - strong [ref=e1345]: "15"
+            - generic [ref=e1346]:
+              - generic [ref=e1347]: 维护许可 /10
+              - strong [ref=e1348]: "10"
+          - paragraph [ref=e1349]:
+            - strong [ref=e1350]: 许可：
+            - text: MIT
+          - group [ref=e1351]:
+            - generic "证据与可执行试跑 展开" [ref=e1352] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1353]: 展开
+        - article [ref=e1354]:
+          - generic [ref=e1355]:
+            - generic [ref=e1356]: "#12"
+            - generic [ref=e1357]:
+              - heading "FastGPT" [level=3] [ref=e1358]
+              - link "labring/FastGPT" [ref=e1359]:
+                - /url: https://github.com/labring/FastGPT
+            - generic [ref=e1364]:
+              - strong [ref=e1365]: "77"
+              - generic [ref=e1366]: /100
+          - generic [ref=e1367]:
+            - generic [ref=e1368]: v4.18.1
+            - generic [ref=e1369]: commit 28836d0
+            - generic [ref=e1370]: 源码或文档可见
+          - paragraph [ref=e1371]: 中文知识库与可视化流程
+          - generic "机制示意：知识库到Flow到模型节点到Debug到标注/输出" [ref=e1372]:
+            - generic [ref=e1373]:
+              - generic [ref=e1374]:
+                - generic [ref=e1375]: "01"
+                - text: 知识库
+              - generic [aria-hidden] [ref=e1376]: →
+            - generic [ref=e1377]:
+              - generic [ref=e1378]:
+                - generic [ref=e1379]: "02"
+                - text: Flow
+              - generic [aria-hidden] [ref=e1380]: →
+            - generic [ref=e1381]:
+              - generic [ref=e1382]:
+                - generic [ref=e1383]: "03"
+                - text: 模型节点
+              - generic [aria-hidden] [ref=e1384]: →
+            - generic [ref=e1385]:
+              - generic [ref=e1386]:
+                - generic [ref=e1387]: "04"
+                - text: Debug
+              - generic [aria-hidden] [ref=e1388]: →
+            - generic [ref=e1390]:
+              - generic [ref=e1391]: "05"
+              - text: 标注/输出
+          - paragraph [ref=e1392]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1393]:
+            - paragraph [ref=e1394]:
+              - strong [ref=e1395]: 核心机制
+              - text: Flow 编排、RAG、MCP、节点日志、Debug 和对话标注；社区版可 Docker 自托管。
+            - paragraph [ref=e1396]:
+              - strong [ref=e1397]: 最值得借用
+              - text: 节点级 Debug 与知识库单点搜索测试适合中文团队复核。
+          - generic [ref=e1398]:
+            - generic [ref=e1399]:
+              - generic [ref=e1400]: 客户端在哪
+              - text: 浏览器 + 自托管或云服务
+            - generic [ref=e1401]:
+              - generic [ref=e1402]: 推理在哪
+              - text: 经模型代理接本地/远程；Provider 清单另核
+            - generic [ref=e1403]:
+              - generic [ref=e1404]: 如何交接
+              - text: Flow、插件、用户交互节点
+            - generic [ref=e1405]:
+              - generic [ref=e1406]: 数据与产物
+              - text: 知识库、对话、应用与节点日志
+          - generic "FastGPT评分明细" [ref=e1407]:
+            - generic [ref=e1408]:
+              - generic [ref=e1409]: 业务适配 /40
+              - strong [ref=e1410]: "34"
+            - generic [ref=e1411]:
+              - generic [ref=e1412]: 本地远程 /30
+              - strong [ref=e1413]: "24"
+            - generic [ref=e1414]:
+              - generic [ref=e1415]: 追踪恢复 /20
+              - strong [ref=e1416]: "14"
+            - generic [ref=e1417]:
+              - generic [ref=e1418]: 维护许可 /10
+              - strong [ref=e1419]: "5"
+          - paragraph [ref=e1420]:
+            - strong [ref=e1421]: 许可：
+            - text: FastGPT 自定义许可；SaaS 限制
+          - group [ref=e1422]:
+            - generic "证据与可执行试跑 展开" [ref=e1423] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1424]: 展开
+        - article [ref=e1425]:
+          - generic [ref=e1426]:
+            - generic [ref=e1427]: "#13"
+            - generic [ref=e1428]:
+              - heading "Activepieces" [level=3] [ref=e1429]
+              - link "activepieces/activepieces" [ref=e1430]:
+                - /url: https://github.com/activepieces/activepieces
+            - generic [ref=e1435]:
+              - strong [ref=e1436]: "76"
+              - generic [ref=e1437]: /100
+          - generic [ref=e1438]:
+            - generic [ref=e1439]: 0.94.0-hotfix.1
+            - generic [ref=e1440]: commit 47c6d6b
+            - generic [ref=e1441]: 源码或文档可见
+          - paragraph [ref=e1442]: 业务自动化与人工审批 Piece
+          - generic "机制示意：Trigger到AI Piece到Approval到Auto Retry到业务动作" [ref=e1443]:
+            - generic [ref=e1444]:
+              - generic [ref=e1445]:
+                - generic [ref=e1446]: "01"
+                - text: Trigger
+              - generic [aria-hidden] [ref=e1447]: →
+            - generic [ref=e1448]:
+              - generic [ref=e1449]:
+                - generic [ref=e1450]: "02"
+                - text: AI Piece
+              - generic [aria-hidden] [ref=e1451]: →
+            - generic [ref=e1452]:
+              - generic [ref=e1453]:
+                - generic [ref=e1454]: "03"
+                - text: Approval
+              - generic [aria-hidden] [ref=e1455]: →
+            - generic [ref=e1456]:
+              - generic [ref=e1457]:
+                - generic [ref=e1458]: "04"
+                - text: Auto Retry
+              - generic [aria-hidden] [ref=e1459]: →
+            - generic [ref=e1461]:
+              - generic [ref=e1462]: "05"
+              - text: 业务动作
+          - paragraph [ref=e1463]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1464]:
+            - paragraph [ref=e1465]:
+              - strong [ref=e1466]: 核心机制
+              - text: Flows 支持分支、循环、代码、自动重试和版本化；Human in the Loop 可延迟或要求审批。
+            - paragraph [ref=e1467]:
+              - strong [ref=e1468]: 最值得借用
+              - text: 把审批做成可复用 Piece，与模型生成分离。
+          - generic [ref=e1469]:
+            - generic [ref=e1470]:
+              - generic [ref=e1471]: 客户端在哪
+              - text: 浏览器 + 自托管或 Cloud
+            - generic [ref=e1472]:
+              - generic [ref=e1473]: 推理在哪
+              - text: AI Pieces；具体本地 Provider 另核
+            - generic [ref=e1474]:
+              - generic [ref=e1475]: 如何交接
+              - text: Flow、Pieces、MCP
+            - generic [ref=e1476]:
+              - generic [ref=e1477]: 数据与产物
+              - text: Flow 版本与执行数据；保留策略另核
+          - generic "Activepieces评分明细" [ref=e1478]:
+            - generic [ref=e1479]:
+              - generic [ref=e1480]: 业务适配 /40
+              - strong [ref=e1481]: "32"
+            - generic [ref=e1482]:
+              - generic [ref=e1483]: 本地远程 /30
+              - strong [ref=e1484]: "22"
+            - generic [ref=e1485]:
+              - generic [ref=e1486]: 追踪恢复 /20
+              - strong [ref=e1487]: "15"
+            - generic [ref=e1488]:
+              - generic [ref=e1489]: 维护许可 /10
+              - strong [ref=e1490]: "7"
+          - paragraph [ref=e1491]:
+            - strong [ref=e1492]: 许可：
+            - text: 社区版 MIT；企业功能商业许可
+          - group [ref=e1493]:
+            - generic "证据与可执行试跑 展开" [ref=e1494] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1495]: 展开
+        - article [ref=e1496]:
+          - generic [ref=e1497]:
+            - generic [ref=e1498]: "#14"
+            - generic [ref=e1499]:
+              - heading "LiteLLM" [level=3] [ref=e1500]
+              - link "BerriAI/litellm" [ref=e1501]:
+                - /url: https://github.com/BerriAI/litellm
+            - generic [ref=e1506]:
+              - strong [ref=e1507]: "75"
+              - generic [ref=e1508]: /100
+          - generic [ref=e1509]:
+            - generic [ref=e1510]: v1.113.4
+            - generic [ref=e1511]: commit 5ab51b1
+            - generic [ref=e1512]: 源码或文档可见
+          - paragraph [ref=e1513]: 统一模型网关、路由与后备
+          - generic "机制示意：Agent到LiteLLM到Router到本地/远程模型到成本/日志" [ref=e1514]:
+            - generic [ref=e1515]:
+              - generic [ref=e1516]:
+                - generic [ref=e1517]: "01"
+                - text: Agent
+              - generic [aria-hidden] [ref=e1518]: →
+            - generic [ref=e1519]:
+              - generic [ref=e1520]:
+                - generic [ref=e1521]: "02"
+                - text: LiteLLM
+              - generic [aria-hidden] [ref=e1522]: →
+            - generic [ref=e1523]:
+              - generic [ref=e1524]:
+                - generic [ref=e1525]: "03"
+                - text: Router
+              - generic [aria-hidden] [ref=e1526]: →
+            - generic [ref=e1527]:
+              - generic [ref=e1528]:
+                - generic [ref=e1529]: "04"
+                - text: 本地/远程模型
+              - generic [aria-hidden] [ref=e1530]: →
+            - generic [ref=e1532]:
+              - generic [ref=e1533]: "05"
+              - text: 成本/日志
+          - paragraph [ref=e1534]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1535]:
+            - paragraph [ref=e1536]:
+              - strong [ref=e1537]: 核心机制
+              - text: OpenAI 格式代理 100+ Provider；Router 负责 retry/fallback、负载均衡、成本跟踪和日志回调。
+            - paragraph [ref=e1538]:
+              - strong [ref=e1539]: 最值得借用
+              - text: 模型选择从各业务节点抽离，统一做超时、预算、路由和切换。
+          - generic [ref=e1540]:
+            - generic [ref=e1541]:
+              - generic [ref=e1542]: 客户端在哪
+              - text: 任意 OpenAI SDK → LiteLLM Proxy
+            - generic [ref=e1543]:
+              - generic [ref=e1544]: 推理在哪
+              - text: Ollama/LM Studio/vLLM 与云 Provider
+            - generic [ref=e1545]:
+              - generic [ref=e1546]: 如何交接
+              - text: 不编排 Agent，只做模型网关
+            - generic [ref=e1547]:
+              - generic [ref=e1548]: 数据与产物
+              - text: 网关日志/支出；后端依部署而定
+          - generic "LiteLLM评分明细" [ref=e1549]:
+            - generic [ref=e1550]:
+              - generic [ref=e1551]: 业务适配 /40
+              - strong [ref=e1552]: "25"
+            - generic [ref=e1553]:
+              - generic [ref=e1554]: 本地远程 /30
+              - strong [ref=e1555]: "30"
+            - generic [ref=e1556]:
+              - generic [ref=e1557]: 追踪恢复 /20
+              - strong [ref=e1558]: "13"
+            - generic [ref=e1559]:
+              - generic [ref=e1560]: 维护许可 /10
+              - strong [ref=e1561]: "7"
+          - paragraph [ref=e1562]:
+            - strong [ref=e1563]: 许可：
+            - text: 自定义/混合标识，需查 LICENSE
+          - group [ref=e1564]:
+            - generic "证据与可执行试跑 展开" [ref=e1565] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1566]: 展开
+        - article [ref=e1567]:
+          - generic [ref=e1568]:
+            - generic [ref=e1569]: "#15"
+            - generic [ref=e1570]:
+              - heading "LobeHub" [level=3] [ref=e1571]
+              - link "lobehub/lobehub" [ref=e1572]:
+                - /url: https://github.com/lobehub/lobehub
+            - generic [ref=e1577]:
+              - strong [ref=e1578]: "74"
+              - generic [ref=e1579]: /100
+          - generic [ref=e1580]:
+            - generic [ref=e1581]: v2.3.9
+            - generic [ref=e1582]: commit e1749dc
+            - generic [ref=e1583]: 源码或文档可见
+          - paragraph [ref=e1584]: 团队聊天中的 Super-Agents
+          - generic "机制示意：团队频道到Super-Agent到后台任务到Callback到结果" [ref=e1585]:
+            - generic [ref=e1586]:
+              - generic [ref=e1587]:
+                - generic [ref=e1588]: "01"
+                - text: 团队频道
+              - generic [aria-hidden] [ref=e1589]: →
+            - generic [ref=e1590]:
+              - generic [ref=e1591]:
+                - generic [ref=e1592]: "02"
+                - text: Super-Agent
+              - generic [aria-hidden] [ref=e1593]: →
+            - generic [ref=e1594]:
+              - generic [ref=e1595]:
+                - generic [ref=e1596]: "03"
+                - text: 后台任务
+              - generic [aria-hidden] [ref=e1597]: →
+            - generic [ref=e1598]:
+              - generic [ref=e1599]:
+                - generic [ref=e1600]: "04"
+                - text: Callback
+              - generic [aria-hidden] [ref=e1601]: →
+            - generic [ref=e1603]:
+              - generic [ref=e1604]: "05"
+              - text: 结果
+          - paragraph [ref=e1605]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1606]:
+            - paragraph [ref=e1607]:
+              - strong [ref=e1608]: 核心机制
+              - text: 仓库定位团队 Super-Agents，存在多 Agent、后台任务和回调代码线索；恢复与本地数据保证未完整核验。
+            - paragraph [ref=e1609]:
+              - strong [ref=e1610]: 最值得借用
+              - text: 借鉴团队内角色入口，不把 Topic 标签当作断点恢复证明。
+          - generic [ref=e1611]:
+            - generic [ref=e1612]:
+              - generic [ref=e1613]: 客户端在哪
+              - text: 团队聊天/桌面与服务端工程
+            - generic [ref=e1614]:
+              - generic [ref=e1615]: 推理在哪
+              - text: 多 Provider 代码线索；本地模型清单另核
+            - generic [ref=e1616]:
+              - generic [ref=e1617]: 如何交接
+              - text: Agent collaboration；具体委派语义待核
+            - generic [ref=e1618]:
+              - generic [ref=e1619]: 数据与产物
+              - text: 数据库/对象存储依部署；恢复未核验
+          - generic "LobeHub评分明细" [ref=e1620]:
+            - generic [ref=e1621]:
+              - generic [ref=e1622]: 业务适配 /40
+              - strong [ref=e1623]: "32"
+            - generic [ref=e1624]:
+              - generic [ref=e1625]: 本地远程 /30
+              - strong [ref=e1626]: "25"
+            - generic [ref=e1627]:
+              - generic [ref=e1628]: 追踪恢复 /20
+              - strong [ref=e1629]: "11"
+            - generic [ref=e1630]:
+              - generic [ref=e1631]: 维护许可 /10
+              - strong [ref=e1632]: "6"
+          - paragraph [ref=e1633]:
+            - strong [ref=e1634]: 许可：
+            - text: NOASSERTION，需查 LICENSE
+          - group [ref=e1635]:
+            - generic "证据与可执行试跑 展开" [ref=e1636] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1637]: 展开
+        - article [ref=e1638]:
+          - generic [ref=e1639]:
+            - generic [ref=e1640]: "#16"
+            - generic [ref=e1641]:
+              - heading "Open WebUI" [level=3] [ref=e1642]
+              - link "open-webui/open-webui" [ref=e1643]:
+                - /url: https://github.com/open-webui/open-webui
+            - generic [ref=e1648]:
+              - strong [ref=e1649]: "73"
+              - generic [ref=e1650]: /100
+          - generic [ref=e1651]:
+            - generic [ref=e1652]: v0.14.0
+            - generic [ref=e1653]: commit f8e9e6c
+            - generic [ref=e1654]: 源码或文档可见
+          - paragraph [ref=e1655]: 本地与云模型的统一入口
+          - generic "机制示意：用户到Open WebUI到模型下拉到Ollama/云 API到本地会话" [ref=e1656]:
+            - generic [ref=e1657]:
+              - generic [ref=e1658]:
+                - generic [ref=e1659]: "01"
+                - text: 用户
+              - generic [aria-hidden] [ref=e1660]: →
+            - generic [ref=e1661]:
+              - generic [ref=e1662]:
+                - generic [ref=e1663]: "02"
+                - text: Open WebUI
+              - generic [aria-hidden] [ref=e1664]: →
+            - generic [ref=e1665]:
+              - generic [ref=e1666]:
+                - generic [ref=e1667]: "03"
+                - text: 模型下拉
+              - generic [aria-hidden] [ref=e1668]: →
+            - generic [ref=e1669]:
+              - generic [ref=e1670]:
+                - generic [ref=e1671]: "04"
+                - text: Ollama/云 API
+              - generic [aria-hidden] [ref=e1672]: →
+            - generic [ref=e1674]:
+              - generic [ref=e1675]: "05"
+              - text: 本地会话
+          - paragraph [ref=e1676]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1677]:
+            - paragraph [ref=e1678]:
+              - strong [ref=e1679]: 核心机制
+              - text: 自托管 Web 服务连接 Ollama 和 OpenAI 兼容 API；数据目录持久化，可离线运行本地模型。
+            - paragraph [ref=e1680]:
+              - strong [ref=e1681]: 最值得借用
+              - text: 作为人工审查与模型对照入口，而不是误认为完整工作流引擎。
+          - generic [ref=e1682]:
+            - generic [ref=e1683]:
+              - generic [ref=e1684]: 客户端在哪
+              - text: 浏览器/桌面 + 本地或服务器 Web 服务
+            - generic [ref=e1685]:
+              - generic [ref=e1686]: 推理在哪
+              - text: 本机 Ollama、OpenAI 兼容本地/云模型
+            - generic [ref=e1687]:
+              - generic [ref=e1688]: 如何交接
+              - text: 以聊天和工具为主；复杂交接需外部编排
+            - generic [ref=e1689]:
+              - generic [ref=e1690]: 数据与产物
+              - text: DATA_DIR 或 Docker volume /app/backend/data
+          - generic "Open WebUI评分明细" [ref=e1691]:
+            - generic [ref=e1692]:
+              - generic [ref=e1693]: 业务适配 /40
+              - strong [ref=e1694]: "28"
+            - generic [ref=e1695]:
+              - generic [ref=e1696]: 本地远程 /30
+              - strong [ref=e1697]: "29"
+            - generic [ref=e1698]:
+              - generic [ref=e1699]: 追踪恢复 /20
+              - strong [ref=e1700]: "10"
+            - generic [ref=e1701]:
+              - generic [ref=e1702]: 维护许可 /10
+              - strong [ref=e1703]: "6"
+          - paragraph [ref=e1704]:
+            - strong [ref=e1705]: 许可：
+            - text: 自定义/品牌条款，需查 LICENSE
+          - group [ref=e1706]:
+            - generic "证据与可执行试跑 展开" [ref=e1707] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1708]: 展开
+        - article [ref=e1709]:
+          - generic [ref=e1710]:
+            - generic [ref=e1711]: "#17"
+            - generic [ref=e1712]:
+              - heading "Temporal" [level=3] [ref=e1713]
+              - link "temporalio/temporal" [ref=e1714]:
+                - /url: https://github.com/temporalio/temporal
+            - generic [ref=e1719]:
+              - strong [ref=e1720]: "72"
+              - generic [ref=e1721]: /100
+          - generic [ref=e1722]:
+            - generic [ref=e1723]: v1.32.3
+            - generic [ref=e1724]: commit a557583
+            - generic [ref=e1725]: 源码或文档可见
+          - paragraph [ref=e1726]: 长流程持久执行与故障恢复
+          - generic "机制示意：Workflow到模型 Activity到人工 Signal到Retry到历史恢复" [ref=e1727]:
+            - generic [ref=e1728]:
+              - generic [ref=e1729]:
+                - generic [ref=e1730]: "01"
+                - text: Workflow
+              - generic [aria-hidden] [ref=e1731]: →
+            - generic [ref=e1732]:
+              - generic [ref=e1733]:
+                - generic [ref=e1734]: "02"
+                - text: 模型 Activity
+              - generic [aria-hidden] [ref=e1735]: →
+            - generic [ref=e1736]:
+              - generic [ref=e1737]:
+                - generic [ref=e1738]: "03"
+                - text: 人工 Signal
+              - generic [aria-hidden] [ref=e1739]: →
+            - generic [ref=e1740]:
+              - generic [ref=e1741]:
+                - generic [ref=e1742]: "04"
+                - text: Retry
+              - generic [aria-hidden] [ref=e1743]: →
+            - generic [ref=e1745]:
+              - generic [ref=e1746]: "05"
+              - text: 历史恢复
+          - paragraph [ref=e1747]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1748]:
+            - paragraph [ref=e1749]:
+              - strong [ref=e1750]: 核心机制
+              - text: Temporal Server 负责 durable execution、状态与重试；业务 Worker 自行调用模型，Web UI 查看执行。
+            - paragraph [ref=e1751]:
+              - strong [ref=e1752]: 最值得借用
+              - text: 当任务跨天、跨人、跨系统时，用持久执行替代脆弱的脚本循环。
+          - generic [ref=e1753]:
+            - generic [ref=e1754]:
+              - generic [ref=e1755]: 客户端在哪
+              - text: 你的 Worker/SDK + Temporal CLI/Web UI
+            - generic [ref=e1756]:
+              - generic [ref=e1757]: 推理在哪
+              - text: 不包含模型客户端；Activity 自行调用
+            - generic [ref=e1758]:
+              - generic [ref=e1759]: 如何交接
+              - text: Workflow/Activity/Signal
+            - generic [ref=e1760]:
+              - generic [ref=e1761]: 数据与产物
+              - text: 服务端执行状态与历史；精确 Replay 规则查开发文档
+          - generic "Temporal评分明细" [ref=e1762]:
+            - generic [ref=e1763]:
+              - generic [ref=e1764]: 业务适配 /40
+              - strong [ref=e1765]: "23"
+            - generic [ref=e1766]:
+              - generic [ref=e1767]: 本地远程 /30
+              - strong [ref=e1768]: "19"
+            - generic [ref=e1769]:
+              - generic [ref=e1770]: 追踪恢复 /20
+              - strong [ref=e1771]: "20"
+            - generic [ref=e1772]:
+              - generic [ref=e1773]: 维护许可 /10
+              - strong [ref=e1774]: "10"
+          - paragraph [ref=e1775]:
+            - strong [ref=e1776]: 许可：
+            - text: MIT
+          - group [ref=e1777]:
+            - generic "证据与可执行试跑 展开" [ref=e1778] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1779]: 展开
+        - article [ref=e1780]:
+          - generic [ref=e1781]:
+            - generic [ref=e1782]: "#18"
+            - generic [ref=e1783]:
+              - heading "Flowise（历史参考）" [level=3] [ref=e1784]
+              - link "FlowiseAI/Flowise" [ref=e1785]:
+                - /url: https://github.com/FlowiseAI/Flowise
+            - generic [ref=e1790]:
+              - strong [ref=e1791]: "68"
+              - generic [ref=e1792]: /100
+          - generic [ref=e1793]:
+            - generic [ref=e1794]: flowise@3.1.4 · 已归档
+            - generic [ref=e1795]: commit 9291856
+            - generic [ref=e1796]: 源码或文档可见（已归档）
+          - paragraph [ref=e1797]: 历史机制：AgentFlow V2 与 Human Input
+          - generic "机制示意：AgentFlow到Tool到Human Input到Execution到Trace Link" [ref=e1798]:
+            - generic [ref=e1799]:
+              - generic [ref=e1800]:
+                - generic [ref=e1801]: "01"
+                - text: AgentFlow
+              - generic [aria-hidden] [ref=e1802]: →
+            - generic [ref=e1803]:
+              - generic [ref=e1804]:
+                - generic [ref=e1805]: "02"
+                - text: Tool
+              - generic [aria-hidden] [ref=e1806]: →
+            - generic [ref=e1807]:
+              - generic [ref=e1808]:
+                - generic [ref=e1809]: "03"
+                - text: Human Input
+              - generic [aria-hidden] [ref=e1810]: →
+            - generic [ref=e1811]:
+              - generic [ref=e1812]:
+                - generic [ref=e1813]: "04"
+                - text: Execution
+              - generic [aria-hidden] [ref=e1814]: →
+            - generic [ref=e1816]:
+              - generic [ref=e1817]: "05"
+              - text: Trace Link
+          - paragraph [ref=e1818]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1819]:
+            - paragraph [ref=e1820]:
+              - strong [ref=e1821]: 核心机制
+              - text: 历史代码包含 AgentFlow V2、executions、trace 分享和 human input dynamic prompt；仓库已归档。
+            - paragraph [ref=e1822]:
+              - strong [ref=e1823]: 最值得借用
+              - text: 只借鉴节点图和人工输入机制，不作为新生产底座。
+          - generic [ref=e1824]:
+            - generic [ref=e1825]:
+              - generic [ref=e1826]: 客户端在哪
+              - text: 浏览器 + 自托管服务（历史版本）
+            - generic [ref=e1827]:
+              - generic [ref=e1828]: 推理在哪
+              - text: 第三方模型节点；本地支持按旧文档核对
+            - generic [ref=e1829]:
+              - generic [ref=e1830]: 如何交接
+              - text: AgentFlow V2
+            - generic [ref=e1831]:
+              - generic [ref=e1832]: 数据与产物
+              - text: 历史 executions/trace；安全补丁停止
+          - generic "Flowise（历史参考）评分明细" [ref=e1833]:
+            - generic [ref=e1834]:
+              - generic [ref=e1835]: 业务适配 /40
+              - strong [ref=e1836]: "31"
+            - generic [ref=e1837]:
+              - generic [ref=e1838]: 本地远程 /30
+              - strong [ref=e1839]: "23"
+            - generic [ref=e1840]:
+              - generic [ref=e1841]: 追踪恢复 /20
+              - strong [ref=e1842]: "13"
+            - generic [ref=e1843]:
+              - generic [ref=e1844]: 维护许可 /10
+              - strong [ref=e1845]: "1"
+          - paragraph [ref=e1846]:
+            - strong [ref=e1847]: 许可：
+            - text: NOASSERTION；已归档
+          - group [ref=e1848]:
+            - generic "证据与可执行试跑 展开" [ref=e1849] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1850]: 展开
+        - article [ref=e1851]:
+          - generic [ref=e1852]:
+            - generic [ref=e1853]: "#19"
+            - generic [ref=e1854]:
+              - heading "Ollama" [level=3] [ref=e1855]
+              - link "ollama/ollama" [ref=e1856]:
+                - /url: https://github.com/ollama/ollama
+            - generic [ref=e1861]:
+              - strong [ref=e1862]: "63"
+              - generic [ref=e1863]: /100
+          - generic [ref=e1864]:
+            - generic [ref=e1865]: v0.40.22
+            - generic [ref=e1866]: commit 0befa6e
+            - generic [ref=e1867]: 源码或文档可见；本地 API 已实测
+          - paragraph [ref=e1868]: 本地模型运行时与 API
+          - generic "机制示意：应用到Ollama API到本地模型到响应到外部评估" [ref=e1869]:
+            - generic [ref=e1870]:
+              - generic [ref=e1871]:
+                - generic [ref=e1872]: "01"
+                - text: 应用
+              - generic [aria-hidden] [ref=e1873]: →
+            - generic [ref=e1874]:
+              - generic [ref=e1875]:
+                - generic [ref=e1876]: "02"
+                - text: Ollama API
+              - generic [aria-hidden] [ref=e1877]: →
+            - generic [ref=e1878]:
+              - generic [ref=e1879]:
+                - generic [ref=e1880]: "03"
+                - text: 本地模型
+              - generic [aria-hidden] [ref=e1881]: →
+            - generic [ref=e1882]:
+              - generic [ref=e1883]:
+                - generic [ref=e1884]: "04"
+                - text: 响应
+              - generic [aria-hidden] [ref=e1885]: →
+            - generic [ref=e1887]:
+              - generic [ref=e1888]: "05"
+              - text: 外部评估
+          - paragraph [ref=e1889]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1890]:
+            - paragraph [ref=e1891]:
+              - strong [ref=e1892]: 核心机制
+              - text: 本地模型管理、推理和 REST API，提供部分 OpenAI 兼容端点；不包含 Agent 编排或 Trace 平台。
+            - paragraph [ref=e1893]:
+              - strong [ref=e1894]: 最值得借用
+              - text: 敏感材料默认先走本地模型；模型输出仍必须评估。
+          - generic [ref=e1895]:
+            - generic [ref=e1896]:
+              - generic [ref=e1897]: 客户端在哪
+              - text: 本机 CLI/应用调用 127.0.0.1:11434
+            - generic [ref=e1898]:
+              - generic [ref=e1899]: 推理在哪
+              - text: 本机推理；具体模型能力不同
+            - generic [ref=e1900]:
+              - generic [ref=e1901]: 如何交接
+              - text: 不提供，交给 LangGraph/Dify 等
+            - generic [ref=e1902]:
+              - generic [ref=e1903]: 数据与产物
+              - text: 本地模型文件；应用产物由调用方保存
+          - generic "Ollama评分明细" [ref=e1904]:
+            - generic [ref=e1905]:
+              - generic [ref=e1906]: 业务适配 /40
+              - strong [ref=e1907]: "18"
+            - generic [ref=e1908]:
+              - generic [ref=e1909]: 本地远程 /30
+              - strong [ref=e1910]: "30"
+            - generic [ref=e1911]:
+              - generic [ref=e1912]: 追踪恢复 /20
+              - strong [ref=e1913]: "5"
+            - generic [ref=e1914]:
+              - generic [ref=e1915]: 维护许可 /10
+              - strong [ref=e1916]: "10"
+          - paragraph [ref=e1917]:
+            - strong [ref=e1918]: 许可：
+            - text: MIT
+          - group [ref=e1919]:
+            - generic "证据与可执行试跑 展开" [ref=e1920] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1921]: 展开
+        - article [ref=e1922]:
+          - generic [ref=e1923]:
+            - generic [ref=e1924]: "#20"
+            - generic [ref=e1925]:
+              - heading "AutoGen（历史参考）" [level=3] [ref=e1926]
+              - link "microsoft/autogen" [ref=e1927]:
+                - /url: https://github.com/microsoft/autogen
+            - generic [ref=e1932]:
+              - strong [ref=e1933]: "52"
+              - generic [ref=e1934]: /100
+          - generic [ref=e1935]:
+            - generic [ref=e1936]: python-v0.7.5 · 已归档
+            - generic [ref=e1937]: commit 8390985
+            - generic [ref=e1938]: 源码或文档可见（已归档）
+          - paragraph [ref=e1939]: 历史机制：多智能体研究原型
+          - generic "机制示意：主 Agent到专家 Agent到AgentTool到Console到历史产物" [ref=e1940]:
+            - generic [ref=e1941]:
+              - generic [ref=e1942]:
+                - generic [ref=e1943]: "01"
+                - text: 主 Agent
+              - generic [aria-hidden] [ref=e1944]: →
+            - generic [ref=e1945]:
+              - generic [ref=e1946]:
+                - generic [ref=e1947]: "02"
+                - text: 专家 Agent
+              - generic [aria-hidden] [ref=e1948]: →
+            - generic [ref=e1949]:
+              - generic [ref=e1950]:
+                - generic [ref=e1951]: "03"
+                - text: AgentTool
+              - generic [aria-hidden] [ref=e1952]: →
+            - generic [ref=e1953]:
+              - generic [ref=e1954]:
+                - generic [ref=e1955]: "04"
+                - text: Console
+              - generic [aria-hidden] [ref=e1956]: →
+            - generic [ref=e1958]:
+              - generic [ref=e1959]: "05"
+              - text: 历史产物
+          - paragraph [ref=e1960]: 机制示意 · 中文讲解保留产品控件英文名
+          - generic [ref=e1961]:
+            - paragraph [ref=e1962]:
+              - strong [ref=e1963]: 核心机制
+              - text: AgentChat 支持群聊和 Agent-as-Tool；Core 有本地/分布式 runtime。项目已停止维护，不能等同本地模型或恢复能力。
+            - paragraph [ref=e1964]:
+              - strong [ref=e1965]: 最值得借用
+              - text: 只研究角色委派范式；新项目评估 Microsoft Agent Framework。
+          - generic [ref=e1966]:
+            - generic [ref=e1967]:
+              - generic [ref=e1968]: 客户端在哪
+              - text: Python/.NET 原型（历史版本）
+            - generic [ref=e1969]:
+              - generic [ref=e1970]: 推理在哪
+              - text: OpenAI 等扩展；本地 runtime≠本地模型
+            - generic [ref=e1971]:
+              - generic [ref=e1972]: 如何交接
+              - text: AgentChat / Agent-as-Tool
+            - generic [ref=e1973]:
+              - generic [ref=e1974]: 数据与产物
+              - text: 页面不足以证明 checkpoint；无安全维护保证
+          - generic "AutoGen（历史参考）评分明细" [ref=e1975]:
+            - generic [ref=e1976]:
+              - generic [ref=e1977]: 业务适配 /40
+              - strong [ref=e1978]: "26"
+            - generic [ref=e1979]:
+              - generic [ref=e1980]: 本地远程 /30
+              - strong [ref=e1981]: "20"
+            - generic [ref=e1982]:
+              - generic [ref=e1983]: 追踪恢复 /20
+              - strong [ref=e1984]: "5"
+            - generic [ref=e1985]:
+              - generic [ref=e1986]: 维护许可 /10
+              - strong [ref=e1987]: "1"
+          - paragraph [ref=e1988]:
+            - strong [ref=e1989]: 许可：
+            - text: 代码 MIT；文档 CC-BY-4.0
+          - group [ref=e1990]:
+            - generic "证据与可执行试跑 展开" [ref=e1991] [cursor=pointer]:
+              - text: 证据与可执行试跑
+              - generic [ref=e1992]: 展开
+    - generic [ref=e1993]:
+      - generic [ref=e1994]:
+        - generic [ref=e1995]:
+          - generic [ref=e1996]: "06"
+          - text: 第一性原理
+        - generic [ref=e1997]:
+          - heading "从零重做，先删掉什么？" [level=2] [ref=e1998]
+          - paragraph [ref=e2000]: 问题不是“怎样做一个家庭服务平台”，而是“怎样在不先开发平台的情况下，验证一个具体任务”。
+      - generic [ref=e2001]:
+        - article [ref=e2002]:
+          - generic [ref=e2003]: "01"
+          - heading "惯例不是真理" [level=3] [ref=e2004]
+          - paragraph [ref=e2005]: 先写 BP、先做 App、先算万亿市场都只是惯例。不可推翻的是具体任务、真实支付和可接受风险。
+        - article [ref=e2006]:
+          - generic [ref=e2007]: "02"
+          - heading "基础单元" [level=3] [ref=e2008]
+          - paragraph [ref=e2009]: 一次任务 = 触发、信息、匹配、交付、确认、售后。成本来自时间、交通、沟通、风险与信任。
+        - article [ref=e2010]:
+          - generic [ref=e2011]: "03"
+          - heading "先删再优化" [level=3] [ref=e2012]
+          - paragraph [ref=e2013]: 删除账户、积分、社交和复杂推荐；先人工交付，稳定后再自动化真正的瓶颈。
+        - article [ref=e2014]:
+          - generic [ref=e2015]: "04"
+          - heading "规模改变问题" [level=3] [ref=e2016]
+          - paragraph [ref=e2017]: 规模扩大后，质控和本地供给成为瓶颈。先标准化边界、检查点和证据格式。
+        - article [ref=e2018]:
+          - generic [ref=e2019]: "05"
+          - heading "护城河" [level=3] [ref=e2020]
+          - paragraph [ref=e2021]: 不是提示词与榜单，而是本地信任、失败数据、交付 SOP、复核速度和复购。
+        - article [ref=e2022]:
+          - generic [ref=e2023]: "06"
+          - heading "面对坏消息" [level=3] [ref=e2024]
+          - paragraph [ref=e2025]: 安全事件、隐私泄露、专业误导和持续亏损都可能发生。不能接受就不进入对应环节。
+        - article [ref=e2026]:
+          - generic [ref=e2027]: "07"
+          - heading "砍掉 30%" [level=3] [ref=e2028]
+          - paragraph [ref=e2029]: 先砍平台功能、宏大叙事和非核心自动化。危机时停止服务、保护当事人、保存记录并转介专业人员。
+      - generic [ref=e2030]:
+        - strong [ref=e2031]: 结论
+        - paragraph [ref=e2032]: 本月只做一个脱敏样题的证据闭环。先访谈和人工交付，达到预设证据线再工具化。
+    - generic [ref=e2033]:
+      - generic [ref=e2034]:
+        - generic [ref=e2035]:
+          - generic [ref=e2036]: "07"
+          - text: 思维模型不是装饰
+        - generic [ref=e2037]:
+          - heading "20 个核对，7 个补充。" [level=2] [ref=e2038]
+          - paragraph [ref=e2040]: 原 20 个模型保留；补充 JTBD、三方分离、服务蓝图、单位经济、证据等级、隐私设计和可证伪性，因为家庭服务不能只有通用商业思维。
+      - generic [ref=e2041]:
+        - group [ref=e2042]:
+          - generic "01 第一性原理 哪些只是行业惯例？" [ref=e2043] [cursor=pointer]:
+            - generic [ref=e2044]: "01"
+            - strong [ref=e2045]: 第一性原理
+            - generic [ref=e2046]: 哪些只是行业惯例？
+        - group [ref=e2047]:
+          - generic "02 系统思维 要素和反馈回路是什么？" [ref=e2048] [cursor=pointer]:
+            - generic [ref=e2049]: "02"
+            - strong [ref=e2050]: 系统思维
+            - generic [ref=e2051]: 要素和反馈回路是什么？
+        - group [ref=e2052]:
+          - generic "03 概率思维 胜率和风险分布如何？" [ref=e2053] [cursor=pointer]:
+            - generic [ref=e2054]: "03"
+            - strong [ref=e2055]: 概率思维
+            - generic [ref=e2056]: 胜率和风险分布如何？
+        - group [ref=e2057]:
+          - generic "04 复利思维 什么能重复增值？" [ref=e2058] [cursor=pointer]:
+            - generic [ref=e2059]: "04"
+            - strong [ref=e2060]: 复利思维
+            - generic [ref=e2061]: 什么能重复增值？
+        - group [ref=e2062]:
+          - generic "05 逆向思维 怎样会搞砸？" [ref=e2063] [cursor=pointer]:
+            - generic [ref=e2064]: "05"
+            - strong [ref=e2065]: 逆向思维
+            - generic [ref=e2066]: 怎样会搞砸？
+        - group [ref=e2067]:
+          - generic "06 二阶思维 后续连锁结果是什么？" [ref=e2068] [cursor=pointer]:
+            - generic [ref=e2069]: "06"
+            - strong [ref=e2070]: 二阶思维
+            - generic [ref=e2071]: 后续连锁结果是什么？
+        - group [ref=e2072]:
+          - generic "07 机会成本 做 A 放弃什么？" [ref=e2073] [cursor=pointer]:
+            - generic [ref=e2074]: "07"
+            - strong [ref=e2075]: 机会成本
+            - generic [ref=e2076]: 做 A 放弃什么？
+        - group [ref=e2077]:
+          - generic "08 边际思维 再投入一份有何增量？" [ref=e2078] [cursor=pointer]:
+            - generic [ref=e2079]: "08"
+            - strong [ref=e2080]: 边际思维
+            - generic [ref=e2081]: 再投入一份有何增量？
+        - group [ref=e2082]:
+          - generic "09 均值回归 单次极端是否可持续？" [ref=e2083] [cursor=pointer]:
+            - generic [ref=e2084]: "09"
+            - strong [ref=e2085]: 均值回归
+            - generic [ref=e2086]: 单次极端是否可持续？
+        - group [ref=e2087]:
+          - generic "10 帕累托法则 哪 20% 决定大部分结果？" [ref=e2088] [cursor=pointer]:
+            - generic [ref=e2089]: "10"
+            - strong [ref=e2090]: 帕累托法则
+            - generic [ref=e2091]: 哪 20% 决定大部分结果？
+        - group [ref=e2092]:
+          - generic "11 奥卡姆剃刀 能否更简单？" [ref=e2093] [cursor=pointer]:
+            - generic [ref=e2094]: "11"
+            - strong [ref=e2095]: 奥卡姆剃刀
+            - generic [ref=e2096]: 能否更简单？
+        - group [ref=e2097]:
+          - generic "12 证实偏差 什么证据会证明我错？" [ref=e2098] [cursor=pointer]:
+            - generic [ref=e2099]: "12"
+            - strong [ref=e2100]: 证实偏差
+            - generic [ref=e2101]: 什么证据会证明我错？
+        - group [ref=e2102]:
+          - generic "13 认知偏误 报价与承诺受何影响？" [ref=e2103] [cursor=pointer]:
+            - generic [ref=e2104]: "13"
+            - strong [ref=e2105]: 认知偏误
+            - generic [ref=e2106]: 报价与承诺受何影响？
+        - group [ref=e2107]:
+          - generic "14 峰终定律 体验记住哪两个点？" [ref=e2108] [cursor=pointer]:
+            - generic [ref=e2109]: "14"
+            - strong [ref=e2110]: 峰终定律
+            - generic [ref=e2111]: 体验记住哪两个点？
+        - group [ref=e2112]:
+          - generic "15 福格行为模型 动机、能力、触发是否齐全？" [ref=e2113] [cursor=pointer]:
+            - generic [ref=e2114]: "15"
+            - strong [ref=e2115]: 福格行为模型
+            - generic [ref=e2116]: 动机、能力、触发是否齐全？
+        - group [ref=e2117]:
+          - generic "16 地图非疆域 模型是否代替了现实？" [ref=e2118] [cursor=pointer]:
+            - generic [ref=e2119]: "16"
+            - strong [ref=e2120]: 地图非疆域
+            - generic [ref=e2121]: 模型是否代替了现实？
+        - group [ref=e2122]:
+          - generic "17 能力圈 哪些必须由专业人员做？" [ref=e2123] [cursor=pointer]:
+            - generic [ref=e2124]: "17"
+            - strong [ref=e2125]: 能力圈
+            - generic [ref=e2126]: 哪些必须由专业人员做？
+        - group [ref=e2127]:
+          - generic "18 囚徒困境 个体低价会否伤害整体质量？" [ref=e2128] [cursor=pointer]:
+            - generic [ref=e2129]: "18"
+            - strong [ref=e2130]: 囚徒困境
+            - generic [ref=e2131]: 个体低价会否伤害整体质量？
+        - group [ref=e2132]:
+          - generic "19 代理问题 服务方目标与家庭一致吗？" [ref=e2133] [cursor=pointer]:
+            - generic [ref=e2134]: "19"
+            - strong [ref=e2135]: 代理问题
+            - generic [ref=e2136]: 服务方目标与家庭一致吗？
+        - group [ref=e2137]:
+          - generic "20 反脆弱 失败是否让系统更强？" [ref=e2138] [cursor=pointer]:
+            - generic [ref=e2139]: "20"
+            - strong [ref=e2140]: 反脆弱
+            - generic [ref=e2141]: 失败是否让系统更强？
+        - group [ref=e2142]:
+          - generic "21 JTBD · 补充 家庭真正‘雇用’服务做什么？" [ref=e2143] [cursor=pointer]:
+            - generic [ref=e2144]: "21"
+            - strong [ref=e2145]: JTBD · 补充
+            - generic [ref=e2146]: 家庭真正‘雇用’服务做什么？
+        - group [ref=e2147]:
+          - generic "22 三方分离 · 补充 谁使用、谁付费、谁决定？" [ref=e2148] [cursor=pointer]:
+            - generic [ref=e2149]: "22"
+            - strong [ref=e2150]: 三方分离 · 补充
+            - generic [ref=e2151]: 谁使用、谁付费、谁决定？
+        - group [ref=e2152]:
+          - generic "23 服务蓝图 · 补充 后台如何支撑前台承诺？" [ref=e2153] [cursor=pointer]:
+            - generic [ref=e2154]: "23"
+            - strong [ref=e2155]: 服务蓝图 · 补充
+            - generic [ref=e2156]: 后台如何支撑前台承诺？
+        - group [ref=e2157]:
+          - generic "24 单位经济 · 补充 每单真正剩多少？" [ref=e2158] [cursor=pointer]:
+            - generic [ref=e2159]: "24"
+            - strong [ref=e2160]: 单位经济 · 补充
+            - generic [ref=e2161]: 每单真正剩多少？
+        - group [ref=e2162]:
+          - generic "25 证据等级 · 补充 什么证据更强？" [ref=e2163] [cursor=pointer]:
+            - generic [ref=e2164]: "25"
+            - strong [ref=e2165]: 证据等级 · 补充
+            - generic [ref=e2166]: 什么证据更强？
+        - group [ref=e2167]:
+          - generic "26 Privacy by Design · 补充 能否默认少收数据？" [ref=e2168] [cursor=pointer]:
+            - generic [ref=e2169]: "26"
+            - strong [ref=e2170]: Privacy by Design · 补充
+            - generic [ref=e2171]: 能否默认少收数据？
+        - group [ref=e2172]:
+          - generic "27 可证伪性 · 补充 什么结果会让我停止？" [ref=e2173] [cursor=pointer]:
+            - generic [ref=e2174]: "27"
+            - strong [ref=e2175]: 可证伪性 · 补充
+            - generic [ref=e2176]: 什么结果会让我停止？
+    - generic [ref=e2177]:
+      - generic [ref=e2178]:
+        - generic [ref=e2179]:
+          - generic [ref=e2180]: "08"
+          - text: 现在就开始，但别自动承诺
+        - generic [ref=e2181]:
+          - heading "一张 7 天验证卡。" [level=2] [ref=e2182]
+          - paragraph [ref=e2184]: 这是候选行动计划，不会自动写入你的任务系统。勾选只保存在当前浏览器；你可以随时清空或修改。
+      - generic [ref=e2185]:
+        - generic [ref=e2186]:
+          - generic [ref=e2187]:
+            - generic [ref=e2188]: 本地进度
+            - strong [ref=e2189]: 0 / 7
+          - generic [ref=e2190] [cursor=pointer]:
+            - checkbox "D1 只选一个任务 写下使用者、付费方、决策者和禁区；其余方向暂停。" [ref=e2191]
+            - generic [ref=e2192]: D1
+            - generic [ref=e2193]:
+              - strong [ref=e2194]: 只选一个任务
+              - generic [ref=e2195]: 写下使用者、付费方、决策者和禁区；其余方向暂停。
+          - generic [ref=e2196] [cursor=pointer]:
+            - checkbox "D2 取得一手材料 约 5 个家庭与 3 个交付方；先取得知情同意。" [ref=e2197]
+            - generic [ref=e2198]: D2
+            - generic [ref=e2199]:
+              - strong [ref=e2200]: 取得一手材料
+              - generic [ref=e2201]: 约 5 个家庭与 3 个交付方；先取得知情同意。
+          - generic [ref=e2202] [cursor=pointer]:
+            - checkbox "D3 画服务蓝图 把触发、等待、交接、失败、售后画在同一张图。" [ref=e2203]
+            - generic [ref=e2204]: D3
+            - generic [ref=e2205]:
+              - strong [ref=e2206]: 画服务蓝图
+              - generic [ref=e2207]: 把触发、等待、交接、失败、售后画在同一张图。
+          - generic [ref=e2208] [cursor=pointer]:
+            - checkbox "D4 算每单时间账 加入交通、候诊、取消、获客、退款和售后，不只算收入。" [ref=e2209]
+            - generic [ref=e2210]: D4
+            - generic [ref=e2211]:
+              - strong [ref=e2212]: 算每单时间账
+              - generic [ref=e2213]: 加入交通、候诊、取消、获客、退款和售后，不只算收入。
+          - generic [ref=e2214] [cursor=pointer]:
+            - checkbox "D5 跑 AI 对照 单模型基线→红队→人审；记录模型、耗时和人工修改。" [ref=e2215]
+            - generic [ref=e2216]: D5
+            - generic [ref=e2217]:
+              - strong [ref=e2218]: 跑 AI 对照
+              - generic [ref=e2219]: 单模型基线→红队→人审；记录模型、耗时和人工修改。
+          - generic [ref=e2220] [cursor=pointer]:
+            - checkbox "D6 做一次低风险试用 只交付边界清楚、可撤回、无专业诊断的最小服务。" [ref=e2221]
+            - generic [ref=e2222]: D6
+            - generic [ref=e2223]:
+              - strong [ref=e2224]: 做一次低风险试用
+              - generic [ref=e2225]: 只交付边界清楚、可撤回、无专业诊断的最小服务。
+          - generic [ref=e2226] [cursor=pointer]:
+            - checkbox "D7 继续、修改或停止 按预注册标准写结论；没有真实支付就不宣布机会成立。" [ref=e2227]
+            - generic [ref=e2228]: D7
+            - generic [ref=e2229]:
+              - strong [ref=e2230]: 继续、修改或停止
+              - generic [ref=e2231]: 按预注册标准写结论；没有真实支付就不宣布机会成立。
+        - generic [ref=e2232]:
+          - paragraph [ref=e2233]: 你的机会验证卡 · 仅本地导出
+          - heading "先写四句话。" [level=3] [ref=e2234]
+          - generic [ref=e2235]:
+            - text: 谁可能付费？
+            - textbox "谁可能付费？" [ref=e2236]:
+              - /placeholder: 例：异地工作的成年子女
+          - generic [ref=e2237]:
+            - text: 要完成什么具体任务？
+            - textbox "要完成什么具体任务？" [ref=e2238]:
+              - /placeholder: 例：一次复诊前资料核对与非诊断性回传
+          - generic [ref=e2239]:
+            - text: 下一步取得什么行为证据？
+            - textbox "下一步取得什么行为证据？" [ref=e2240]:
+              - /placeholder: 例：5 次真实访谈 + 1 次合法低风险试用
+          - generic [ref=e2241]:
+            - text: 出现什么就停止或修改？
+            - textbox "出现什么就停止或修改？" [ref=e2242]:
+              - /placeholder: 例：无人愿意支付，或每单时间不可控
+          - paragraph [ref=e2243]: 不要填写姓名、身份证号、完整病历、账户或联系方式。内容不会上传；点击后仅下载 TXT。
+          - button "导出验证卡" [ref=e2244] [cursor=pointer]
+    - generic [ref=e2247]:
+      - generic [ref=e2248]:
+        - generic [ref=e2249]:
+          - generic [ref=e2250]: "09"
+          - text: 风险检测，而非自我鼓励
+        - generic [ref=e2251]:
+          - heading "20 个偏航信号。" [level=2] [ref=e2252]
+          - paragraph [ref=e2254]: 这份清单同时约束家庭项目与你的职业转型：不让工具、焦虑和沉没成本替代真实行动。勾选表示“我已核对”，不代表问题已消失。
+      - generic [ref=e2255]: 已核对 0 / 20
+      - table "二十项风险检测" [ref=e2258]:
+        - row "核对 风险 检测信号 控制动作" [ref=e2259]:
+          - generic [ref=e2260]: 核对
+          - generic [ref=e2261]: 风险
+          - generic [ref=e2262]: 检测信号
+          - generic [ref=e2263]: 控制动作
+        - row "核对风险：信息过载 01 · 信息过载 连续两天只收藏不访谈 关闭情报流，只按具体问题搜索" [ref=e2264] [cursor=pointer]:
+          - checkbox "核对风险：信息过载" [ref=e2265]
+          - strong [ref=e2266]: 01 · 信息过载
+          - generic [ref=e2267]: 连续两天只收藏不访谈
+          - generic [ref=e2268]: 关闭情报流，只按具体问题搜索
+        - row "核对风险：完美主义 02 · 完美主义 没有硬截止、无人看到成果 先交付够用版，由真实反馈迭代" [ref=e2269] [cursor=pointer]:
+          - checkbox "核对风险：完美主义" [ref=e2270]
+          - strong [ref=e2271]: 02 · 完美主义
+          - generic [ref=e2272]: 没有硬截止、无人看到成果
+          - generic [ref=e2273]: 先交付够用版，由真实反馈迭代
+        - row "核对风险：城市过度优化 03 · 城市过度优化 仍在比较成渝而没有样本 两边同时取样，用回复率决定" [ref=e2274] [cursor=pointer]:
+          - checkbox "核对风险：城市过度优化" [ref=e2275]
+          - strong [ref=e2276]: 03 · 城市过度优化
+          - generic [ref=e2277]: 仍在比较成渝而没有样本
+          - generic [ref=e2278]: 两边同时取样，用回复率决定
+        - row "核对风险：薪酬/收入锚定 04 · 薪酬/收入锚定 用理想收入倒推市场 分开生存线与理想线，不作收益承诺" [ref=e2279] [cursor=pointer]:
+          - checkbox "核对风险：薪酬/收入锚定" [ref=e2280]
+          - strong [ref=e2281]: 04 · 薪酬/收入锚定
+          - generic [ref=e2282]: 用理想收入倒推市场
+          - generic [ref=e2283]: 分开生存线与理想线，不作收益承诺
+        - row "核对风险：沉没成本 05 · 沉没成本 因过去投入拒绝停止 每周按新证据重新决定" [ref=e2284] [cursor=pointer]:
+          - checkbox "核对风险：沉没成本" [ref=e2285]
+          - strong [ref=e2286]: 05 · 沉没成本
+          - generic [ref=e2287]: 因过去投入拒绝停止
+          - generic [ref=e2288]: 每周按新证据重新决定
+        - row "核对风险：全有或全无 06 · 全有或全无 不接受过渡形态 允许人工、合作方与兼职试点" [ref=e2289] [cursor=pointer]:
+          - checkbox "核对风险：全有或全无" [ref=e2290]
+          - strong [ref=e2291]: 06 · 全有或全无
+          - generic [ref=e2292]: 不接受过渡形态
+          - generic [ref=e2293]: 允许人工、合作方与兼职试点
+        - row "核对风险：工具跳跃 07 · 工具跳跃 新工具多于真实访谈 一个主工作流跑通后再评估" [ref=e2294] [cursor=pointer]:
+          - checkbox "核对风险：工具跳跃" [ref=e2295]
+          - strong [ref=e2296]: 07 · 工具跳跃
+          - generic [ref=e2297]: 新工具多于真实访谈
+          - generic [ref=e2298]: 一个主工作流跑通后再评估
+        - row "核对风险：确认偏误 08 · 确认偏误 没有不利证据栏 强制记录反例和未购买原因" [ref=e2299] [cursor=pointer]:
+          - checkbox "核对风险：确认偏误" [ref=e2300]
+          - strong [ref=e2301]: 08 · 确认偏误
+          - generic [ref=e2302]: 没有不利证据栏
+          - generic [ref=e2303]: 强制记录反例和未购买原因
+        - row "核对风险：并行分散 09 · 并行分散 主线未完成仍开新项目 想法只进候选清单，不自动启动" [ref=e2304] [cursor=pointer]:
+          - checkbox "核对风险：并行分散" [ref=e2305]
+          - strong [ref=e2306]: 09 · 并行分散
+          - generic [ref=e2307]: 主线未完成仍开新项目
+          - generic [ref=e2308]: 想法只进候选清单，不自动启动
+        - row "核对风险：外部验证依赖 10 · 外部验证依赖 用准备感觉替代行为 只看访谈、交付、支付和退款" [ref=e2309] [cursor=pointer]:
+          - checkbox "核对风险：外部验证依赖" [ref=e2310]
+          - strong [ref=e2311]: 10 · 外部验证依赖
+          - generic [ref=e2312]: 用准备感觉替代行为
+          - generic [ref=e2313]: 只看访谈、交付、支付和退款
+        - row "核对风险：年龄焦虑 11 · 年龄焦虑 用‘太晚了’替代阶段目标 以 90 天行为证据复盘" [ref=e2314] [cursor=pointer]:
+          - checkbox "核对风险：年龄焦虑" [ref=e2315]
+          - strong [ref=e2316]: 11 · 年龄焦虑
+          - generic [ref=e2317]: 用‘太晚了’替代阶段目标
+          - generic [ref=e2318]: 以 90 天行为证据复盘
+        - row "核对风险：低估组织经验 12 · 低估组织经验 只展示工具不讲约束 写清资质、协作和版本限制" [ref=e2319] [cursor=pointer]:
+          - checkbox "核对风险：低估组织经验" [ref=e2320]
+          - strong [ref=e2321]: 12 · 低估组织经验
+          - generic [ref=e2322]: 只展示工具不讲约束
+          - generic [ref=e2323]: 写清资质、协作和版本限制
+        - row "核对风险：FOMO 13 · FOMO 新方向出现立即切换 不是更优就下周再看" [ref=e2324] [cursor=pointer]:
+          - checkbox "核对风险：FOMO" [ref=e2325]
+          - strong [ref=e2326]: 13 · FOMO
+          - generic [ref=e2327]: 新方向出现立即切换
+          - generic [ref=e2328]: 不是更优就下周再看
+        - row "核对风险：短期/长期错位 14 · 短期/长期错位 只做快速展示内容 每天保留一个可复核积累动作" [ref=e2329] [cursor=pointer]:
+          - checkbox "核对风险：短期/长期错位" [ref=e2330]
+          - strong [ref=e2331]: 14 · 短期/长期错位
+          - generic [ref=e2332]: 只做快速展示内容
+          - generic [ref=e2333]: 每天保留一个可复核积累动作
+        - row "核对风险：自我叙事固化 15 · 自我叙事固化 以背景而非问题定义自己 用解决什么家庭任务描述项目" [ref=e2334] [cursor=pointer]:
+          - checkbox "核对风险：自我叙事固化" [ref=e2335]
+          - strong [ref=e2336]: 15 · 自我叙事固化
+          - generic [ref=e2337]: 以背景而非问题定义自己
+          - generic [ref=e2338]: 用解决什么家庭任务描述项目
+        - row "核对风险：准备伪装 16 · 准备伪装 达到指标仍不接触对象 达到预设硬指标即行动" [ref=e2339] [cursor=pointer]:
+          - checkbox "核对风险：准备伪装" [ref=e2340]
+          - strong [ref=e2341]: 16 · 准备伪装
+          - generic [ref=e2342]: 达到指标仍不接触对象
+          - generic [ref=e2343]: 达到预设硬指标即行动
+        - row "核对风险：比较对象错位 17 · 比较对象错位 对标成熟机构创始人 对标同样从小型验证开始的人" [ref=e2344] [cursor=pointer]:
+          - checkbox "核对风险：比较对象错位" [ref=e2345]
+          - strong [ref=e2346]: 17 · 比较对象错位
+          - generic [ref=e2347]: 对标成熟机构创始人
+          - generic [ref=e2348]: 对标同样从小型验证开始的人
+        - row "核对风险：高估 AI 18 · 高估 AI 无人工决策和失败样例 标注 AI 辅助与人工判断" [ref=e2349] [cursor=pointer]:
+          - checkbox "核对风险：高估 AI" [ref=e2350]
+          - strong [ref=e2351]: 18 · 高估 AI
+          - generic [ref=e2352]: 无人工决策和失败样例
+          - generic [ref=e2353]: 标注 AI 辅助与人工判断
+        - row "核对风险：目标漂移 19 · 目标漂移 每周唯一优先级变化 显眼写出当前唯一验证命题" [ref=e2354] [cursor=pointer]:
+          - checkbox "核对风险：目标漂移" [ref=e2355]
+          - strong [ref=e2356]: 19 · 目标漂移
+          - generic [ref=e2357]: 每周唯一优先级变化
+          - generic [ref=e2358]: 显眼写出当前唯一验证命题
+        - row "核对风险：负面闭环 20 · 负面闭环 反复说‘没准备好’ 转成约一个人、改一页的最小行动" [ref=e2359] [cursor=pointer]:
+          - checkbox "核对风险：负面闭环" [ref=e2360]
+          - strong [ref=e2361]: 20 · 负面闭环
+          - generic [ref=e2362]: 反复说‘没准备好’
+          - generic [ref=e2363]: 转成约一个人、改一页的最小行动
+    - generic [ref=e2364]:
+      - generic [ref=e2365]:
+        - generic [ref=e2366]:
+          - generic [ref=e2367]: "10"
+          - text: 100 倍能力复核
+        - generic [ref=e2368]:
+          - heading "先定义什么不能牺牲。" [level=2] [ref=e2369]
+          - paragraph [ref=e2371]: 不修改代码做性能承诺。只有可测指标、真实基线、收益评估和验证方法；“全面提升 100 倍”在数学与产品上都不可直接接受。
+      - generic [ref=e2372]:
+        - article [ref=e2373]:
+          - text: 可自动化的部分
+          - heading "批量预处理与回归测试" [level=3] [ref=e2374]
+          - paragraph [ref=e2375]: 可探索 100 倍吞吐：并行处理脱敏材料、缓存相同证据、批量跑断言。前提是不降低召回、引用正确性和人工抽检。
+          - strong [ref=e2376]: 候选口径：每小时完成且通过评估的证据卡数
+        - article [ref=e2377]:
+          - text: 不能强行的部分
+          - heading "访谈、信任与专业判断" [level=3] [ref=e2378]
+          - paragraph [ref=e2379]: 真实访谈、老人授权、医疗/心理/金融判断不能压缩 100 倍。自动化不能替代建立信任，也不能把未读材料标成已审核。
+          - strong [ref=e2380]: 结论：不接受 blanket 100×
+        - article [ref=e2381]:
+          - text: 验证方案
+          - heading "先基线，后单变量实验" [level=3] [ref=e2382]
+          - paragraph [ref=e2383]: 固定 100 份脱敏样本与同一评估集；测吞吐、P95、成本、失败率、人工修订率。每次只改并行度、缓存或模型路由一个变量。
+          - strong [ref=e2384]: 通过：质量不下降且成本/延迟有实测收益
+      - generic [ref=e2385]:
+        - strong [ref=e2386]: 当前状态：方案待评审，未为性能修改代码。
+        - paragraph [ref=e2387]: 构建与浏览器实测数据将在发布验收后写入 Release Report；没有运行数据时不填造假数字。
+    - generic [ref=e2388]:
+      - generic [ref=e2389]:
+        - generic [ref=e2390]:
+          - generic [ref=e2391]: "11"
+          - text: 来源与素材
+        - generic [ref=e2392]:
+          - heading "每一个关键数字，都能回去。" [level=2] [ref=e2393]
+          - paragraph [ref=e2395]: 官方统计保留调查时点；GitHub 保留 release/commit；照片与视频只作情境示意。未验证项不以“实测通过”收尾。
+      - generic [ref=e2396]:
+        - link "01 中国老龄协会 · 第五次全国抽样调查 2021 年调查时点 / 127,287 有效样本" [ref=e2397]:
+          - /url: https://www.chinafpa.org.cn/tzgg/202410/t20241025_19389.html
+          - generic [ref=e2398]: "01"
+          - strong [ref=e2399]: 中国老龄协会 · 第五次全国抽样调查
+          - generic [ref=e2400]: 2021 年调查时点 / 127,287 有效样本
+        - link "02 半月谈 / 中新网 · 普惠托育供需错配 2025-04-21 / 含 7.86% 数据口径" [ref=e2405]:
+          - /url: https://www.chinanews.com.cn/sh/2025/04-21/10402974.shtml
+          - generic [ref=e2406]: "02"
+          - strong [ref=e2407]: 半月谈 / 中新网 · 普惠托育供需错配
+          - generic [ref=e2408]: 2025-04-21 / 含 7.86% 数据口径
+        - link "03 中国政府网 · 育儿补贴政策解读 2025-07-29 / 每孩每年 3600 元基础标准" [ref=e2413]:
+          - /url: https://www.gov.cn/zhengce/202507/content_7034225.htm
+          - generic [ref=e2414]: "03"
+          - strong [ref=e2415]: 中国政府网 · 育儿补贴政策解读
+          - generic [ref=e2416]: 2025-07-29 / 每孩每年 3600 元基础标准
+        - link "04 民政部 · 婚姻家庭辅导服务 2026-05-10 / 2025 年服务数据" [ref=e2421]:
+          - /url: https://www.mca.gov.cn/n152/n166/c1662004999980010761/content.html
+          - generic [ref=e2422]: "04"
+          - strong [ref=e2423]: 民政部 · 婚姻家庭辅导服务
+          - generic [ref=e2424]: 2026-05-10 / 2025 年服务数据
+        - link "05 Dify · Human Input 人审表单、动作分支与超时策略" [ref=e2429]:
+          - /url: https://docs.dify.ai/zh/use-dify/nodes/human-input
+          - generic [ref=e2430]: "05"
+          - strong [ref=e2431]: Dify · Human Input
+          - generic [ref=e2432]: 人审表单、动作分支与超时策略
+        - link "06 n8n · Executions & Retry 完成节点保留与失败节点重复风险" [ref=e2437]:
+          - /url: https://docs.n8n.io/build/understand-workflows/understand-executions/view-all-executions/
+          - generic [ref=e2438]: "06"
+          - strong [ref=e2439]: n8n · Executions & Retry
+          - generic [ref=e2440]: 完成节点保留与失败节点重复风险
+        - link "07 LangGraph · Persistence Checkpointer、Store 与生产持久化边界" [ref=e2445]:
+          - /url: https://docs.langchain.com/oss/python/langgraph/persistence
+          - generic [ref=e2446]: "07"
+          - strong [ref=e2447]: LangGraph · Persistence
+          - generic [ref=e2448]: Checkpointer、Store 与生产持久化边界
+        - link "08 LangGraph · Interrupts 人工中断、恢复与节点重执行规则" [ref=e2453]:
+          - /url: https://docs.langchain.com/oss/python/langgraph/interrupts
+          - generic [ref=e2454]: "08"
+          - strong [ref=e2455]: LangGraph · Interrupts
+          - generic [ref=e2456]: 人工中断、恢复与节点重执行规则
+        - link "09 Pexels · 居家照护视频 cottonbro studio / 44 秒 / 情境素材" [ref=e2461]:
+          - /url: https://www.pexels.com/video/a-woman-taking-care-of-the-elderly-6943483/
+          - generic [ref=e2462]: "09"
+          - strong [ref=e2463]: Pexels · 居家照护视频
+          - generic [ref=e2464]: cottonbro studio / 44 秒 / 情境素材
+        - link "10 设计规则 · Atlassian Reduced Motion 尊重 prefers-reduced-motion" [ref=e2469]:
+          - /url: https://atlassian.design/components/motion/accessibility
+          - generic [ref=e2470]: "10"
+          - strong [ref=e2471]: 设计规则 · Atlassian Reduced Motion
+          - generic [ref=e2472]: 尊重 prefers-reduced-motion
+      - generic [ref=e2477]:
+        - heading "设计不是“苹果白 + 大圆角”" [level=3] [ref=e2478]
+        - paragraph [ref=e2479]: 本站采用暖纸色、宋体标题、编辑部网格与真实摄影。参考 Primer 的语义与无障碍、Carbon 的动效编排、Atlassian 的 reduced-motion，以及你既有 GitHub Top 50 快照中的 Radix / Motion / 组件 Token 规则；不复制皮肤，不使用无许可代码。
+        - link "查看既有 Top 50 研究快照" [ref=e2480]:
+          - /url: https://github.com/wulinjun007/design-components-top50
+  - contentinfo [ref=e2485]:
+    - generic [ref=e2486]:
+      - generic [ref=e2487]: 事
+      - strong [ref=e2488]: 家事证据所
+    - paragraph [ref=e2489]: 把宏观焦虑，拆成一次可验证的小任务。AI 辅助研究，人保留价值判断与最终决定权。
+    - generic [ref=e2490]:
+      - generic [ref=e2491]: 研究版本 v1.0
+      - generic [ref=e2492]: 2026-12-13
+      - link "回到顶部 ↑" [ref=e2493]:
+        - /url: "#top"

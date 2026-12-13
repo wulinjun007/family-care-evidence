@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+.playwright-cli/
+.DS_Store
+*.log
+verification/*.sqlite
+verification/*.sqlite-shm
+verification/*.sqlite-wal
+.env
+.env.*
+!.env.example
