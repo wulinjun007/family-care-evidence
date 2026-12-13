@@ -6,7 +6,7 @@
 - 生成工具：WorkBuddy；Node/Vite 生产构建、WebKit Performance API、Ollama 本机推理结果
 - 资料来源：`verification/single-model-baseline*.json`、`verification/langgraph-result.json`、本地 `npm run build`、本地生产预览 `http://127.0.0.1:4173/`
 - 完成状态：已生成 / 待审核
-- 待验证事项：GitHub Pages 公网性能、100 份固定脱敏样本、并行/缓存/路由单变量实验、质量与人工修订率回归
+- 待验证事项：100 份固定脱敏样本、并行/缓存/路由单变量实验、质量与人工修订率回归
 
 ## 结论先说
 
@@ -126,4 +126,18 @@ Intake、互不依赖的批量样本、回归断言可以并行；人工审核�
 
 ## 当前状态
 
-方案已形成，尚未为性能修改代码；公网性能与 100 份样本实验均未执行。后续若部署后测到生产环境数据，应另建带日期和 URL 的附录，不覆盖本基线。
+方案已形成，尚未为性能修改代码；100 份样本实验未执行。公网单次实测见下方附录，不覆盖本地基线。
+
+## 附录：GitHub Pages 公网单次实测（2026-12-14 00:54 CST）
+
+- URL：`https://wulinjun007.github.io/family-care-evidence/`
+- 环境：WebKit，1440×1000，未控制所在地网络与 CDN 节点；单次测量，不代表 P50/P95。
+- TTFB：1108 ms（本地预览 95 ms）
+- DOM Content Loaded：1976 ms（本地预览 192 ms）
+- Load：1977 ms（本地预览 194 ms）
+- LCP：2944 ms（本地预览 832 ms）
+- Long Tasks：0
+- 手机端 390px：无横向溢出；菜单可开合，Escape 可关闭；夜读背景实测 `rgb(23, 28, 25)`。
+- 公网资源：图片、视频、证据 JSON、复跑脚本、robots.txt、sitemap.xml、favicon 均返回 HTTP 200。
+
+这组数据说明公网瓶颈明显不同于本机回环，但不能作为 100× 优化的依据。下一步应在固定网络、固定设备下重复至少 5 次，区分 CDN/DNS、图片体积和渲染开销，再决定是否优化；当前不为性能修改代码。
